@@ -43,12 +43,16 @@
     "briefing": {
       "summary": "The board is considering two separate resolutions: revenue bonds for Lotus Vale in Midvale (2026-39) and reservation of federal 4% housing credits (2026-40). A bond authorization or credit reservation does not establish that financing has closed or that taxpayers guarantee repayment.",
       "questions": "Request the project sources-and-uses schedule, lender underwriting, affordability restrictions, trustee disclosures and bond security. What happens if rents or occupancy fall below projections?",
-      "missing": "The meeting book is attached to the notice; project-level underwriting and actual guarantee terms require further review.",
+      "missing": "The meeting book is attached to the notice; project-level underwriting and actual guarantee terms require further review. Public packet or policy attachments are linked above/below for independent review; no formal records request is currently recommended.",
       "checked": "2026-12-08",
       "sources": [
         {
           "title": "Official meeting notice / committee page",
           "url": "https://www.utah.gov/pmn/sitemap/notice/1128803.html"
+        },
+        {
+          "title": "December 10 board meeting book — pending full review",
+          "url": "https://www.utah.gov/pmn/files/1528151.pdf"
         }
       ]
     }
@@ -373,7 +377,7 @@
     "briefing": {
       "summary": "The posted agenda also includes a community development block grant hearing, development agreement near 1500 W 725 N, budget changes, wastewater clarifier, trail bids and proposed amendments to the city's PID policy.",
       "questions": "Ask for PID policy redlines, debt and taxpayer safeguards, filtration plant alternatives, project costs and funding sources; clarify parking impacts for businesses and residents.",
-      "missing": "Grant application, contracts, bids and policy amendments require packet review.",
+      "missing": "Grant application, contracts, bids and policy amendments require packet review. Public packet or policy attachments are linked above/below for independent review; no formal records request is currently recommended.",
       "checked": "2026-12-08",
       "sources": [
         {
@@ -383,6 +387,10 @@
         {
           "title": "Utah Legislature — public infrastructure district background",
           "url": "https://budget.utah.gov/power-of-pids/"
+        },
+        {
+          "title": "December 9 complete council packet — pending full review",
+          "url": "https://www.utah.gov/pmn/files/1528655.pdf"
         }
       ]
     }
@@ -627,12 +635,16 @@
     "briefing": {
       "summary": "Lomond View requests preliminary approval for up to 454 lots; Creekside at JDC Ranch phases 8–11 requests 83 units plus 13 open-space parcels. Legislative proposals include Powder Mountain's replacement agreement, West Creek (29.6 acres, potential 2.9 units/acre), Cameron Pointe phase 2 (5.17 acres), Westbridge McFarland (287.05 acres) and Price (129.58 acres).",
       "questions": "Ask for cumulative water, sewer, school and traffic capacity; public cost and maintenance commitments; agreement redlines; enforceable open-space requirements; and whether density is new or transferred from an existing approval.",
-      "missing": "See linked Hive case files. Full engineering capacity, financing and final agreements remain to be verified.",
+      "missing": "See linked Hive case files. Full engineering capacity, financing and final agreements remain to be verified. Public packet or policy attachments are linked above/below for independent review; no formal records request is currently recommended.",
       "checked": "2026-12-08",
       "sources": [
         {
           "title": "Official meeting notice / committee page",
           "url": "https://www.utah.gov/pmn/sitemap/notice/1128393.html"
+        },
+        {
+          "title": "December 10 planning packet — pending full review",
+          "url": "https://www.utah.gov/pmn/files/1527275.pdf"
         }
       ]
     }
@@ -735,12 +747,20 @@
     "briefing": {
       "summary": "The board schedules possible action on 2027 legislation and policies for credit enhancement and startup grants. Credit enhancement concerns borrowing support; startup grants concern initial school costs.",
       "questions": "Ask which bills are proposed, eligibility and award terms, who bears losses, safeguards for closures, measurable outcomes and disclosure of recipients.",
-      "missing": "See existing charter-school research; final policy texts and funding commitments require review.",
+      "missing": "See existing charter-school research; final policy texts and funding commitments require review. Public packet or policy attachments are linked above/below for independent review; no formal records request is currently recommended.",
       "checked": "2026-12-08",
       "sources": [
         {
           "title": "Official meeting notice / committee page",
           "url": "https://www.utah.gov/pmn/sitemap/notice/1128793.html"
+        },
+        {
+          "title": "Credit enhancement policy amendment process — pending full review",
+          "url": "https://www.utah.gov/pmn/files/1528695.pdf"
+        },
+        {
+          "title": "Startup grant process — pending full review",
+          "url": "https://www.utah.gov/pmn/files/1528697.pdf"
         }
       ]
     }
