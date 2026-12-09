@@ -15,7 +15,25 @@
     "status": "Scheduled",
     "contactName": "Rhonda Pregeant",
     "phone": "801-902-8200",
-    "publicComment": "No designated public comment item; ask about written questions."
+    "publicComment": "No designated public comment item; ask about written questions.",
+    "issues": [
+      "Housing & development",
+      "Government transparency"
+    ],
+    "legislation": [
+      {
+        "title": "H.B. 68 (2026) — Housing and Community Development Amendments",
+        "url": "https://le.utah.gov/Session/2026/bills/static/HB0068.html",
+        "relationship": "Governing context — changes housing administration and trustee expertise requirements; not an agenda bill."
+      }
+    ],
+    "researchNote": "Liberty Corner project costs, underwriting, developer compensation and trustee conflict safeguards are under investigation. No direct connection to this meeting’s agenda confirmed.",
+    "questions": [
+      "What underwriting and debt coverage standards must projects meet?",
+      "What happens if a financed development defaults?",
+      "How are trustee conflicts disclosed and managed?",
+      "Who bears financial losses?"
+    ]
   },
   {
     "id": "1116685",
@@ -28,7 +46,10 @@
     "location": "2783 S. Leadership Court, Suite 100, West Valley City",
     "notice": "https://www.utah.gov/pmn/sitemap/notice/1116685.html",
     "description": "Official notice and meeting records.",
-    "status": "Archived"
+    "status": "Archived",
+    "issues": [
+      "Housing & development"
+    ]
   },
   {
     "id": "LEG-APP-20261208",
@@ -41,7 +62,8 @@
     "location": "See legislative committee page",
     "notice": "https://le.utah.gov/committee/committee.jsp?com=appexe&year=2026",
     "description": "Revised meeting listed on legislative calendar; consult committee for records.",
-    "status": "Archived"
+    "status": "Archived",
+    "issues": []
   },
   {
     "id": "LEG-AUD-20261208",
@@ -54,7 +76,10 @@
     "location": "See legislative committee page",
     "notice": "https://le.utah.gov/committee/committee.jsp?com=speaud&year=2026",
     "description": "Revised meeting listed on legislative calendar; consult committee for records.",
-    "status": "Archived"
+    "status": "Archived",
+    "issues": [
+      "Government transparency"
+    ]
   },
   {
     "id": "LEG-MGMT-20261208",
@@ -67,7 +92,8 @@
     "location": "See legislative committee page",
     "notice": "https://le.utah.gov/committee/committee.jsp?com=speman&year=2026",
     "description": "Revised meeting listed on legislative calendar; consult committee for records.",
-    "status": "Archived"
+    "status": "Archived",
+    "issues": []
   },
   {
     "id": "1128537",
@@ -84,7 +110,10 @@
     "contact": "salemcity@salemcity.org",
     "contactName": "Salem City Office",
     "phone": "801-423-2770",
-    "publicComment": "Request Zoom access before 5 PM; two public hearings."
+    "publicComment": "Request Zoom access before 5 PM; two public hearings.",
+    "issues": [
+      "Water & Great Salt Lake"
+    ]
   },
   {
     "id": "1128875",
@@ -102,7 +131,11 @@
     "contact": "sramirez@sslc.gov",
     "contactName": "Ariel Andrus",
     "phone": "801-483-6019",
-    "publicComment": "Work meeting; check notice for participation."
+    "publicComment": "Work meeting; check notice for participation.",
+    "issues": [
+      "Public infrastructure districts",
+      "Water & Great Salt Lake"
+    ]
   },
   {
     "id": "1128877",
@@ -120,7 +153,10 @@
     "contact": "sramirez@sslc.gov",
     "contactName": "Ariel Andrus",
     "phone": "801-483-6019",
-    "publicComment": "Public comments and budget hearing at 7:30 PM or later."
+    "publicComment": "Public comments and budget hearing at 7:30 PM or later.",
+    "issues": [
+      "Public infrastructure districts"
+    ]
   },
   {
     "id": "1129035",
@@ -138,7 +174,10 @@
     "contact": "juliegomez@utah.gov",
     "contactName": "Julie Gomez",
     "phone": "801-256-2324",
-    "publicComment": "Zoom registration available; contact council for comment procedures."
+    "publicComment": "Zoom registration available; contact council for comment procedures.",
+    "issues": [
+      "Government transparency"
+    ]
   },
   {
     "id": "1129227",
@@ -156,7 +195,10 @@
     "contact": "ramber@cedarcityut.gov",
     "contactName": "Amber Ray",
     "phone": "435-865-5106",
-    "publicComment": "Work meeting; check notice for participation."
+    "publicComment": "Work meeting; check notice for participation.",
+    "issues": [
+      "Water & Great Salt Lake"
+    ]
   },
   {
     "id": "1129517",
@@ -175,7 +217,8 @@
     "phone": "801-851-8113",
     "publicComment": "Public comments limited to two minutes unless approved otherwise.",
     "contact": "commissionclerk@utahcounty.gov",
-    "packet": "https://www.utah.gov/pmn/files/1529333.pdf"
+    "packet": "https://www.utah.gov/pmn/files/1529333.pdf",
+    "issues": []
   },
   {
     "id": "LEG-EOJC-20261209",
@@ -192,7 +235,10 @@
     "contact": "lbell@le.utah.gov",
     "contactName": "Lauren Bell",
     "phone": "",
-    "publicComment": "Virtual participation and comment at chair’s discretion; see committee page."
+    "publicComment": "Virtual participation and comment at chair’s discretion; see committee page.",
+    "issues": [
+      "Government transparency"
+    ]
   },
   {
     "id": "1123018",
@@ -208,7 +254,10 @@
     "status": "Scheduled",
     "contactName": "Farr West City Recorder",
     "phone": "801-731-4187",
-    "publicComment": "Public hearing on site development standards."
+    "publicComment": "Public hearing on site development standards.",
+    "issues": [
+      "Housing & development"
+    ]
   },
   {
     "id": "1125885",
@@ -226,7 +275,10 @@
     "contact": "jbusjahn@utah.gov",
     "contactName": "Jeff Busjahn",
     "phone": "801-530-6628",
-    "publicComment": "Contact board for participation details; proceedings include disciplinary matters."
+    "publicComment": "Contact board for participation details; proceedings include disciplinary matters.",
+    "issues": [
+      "Government transparency"
+    ]
   },
   {
     "id": "1128393",
@@ -266,6 +318,21 @@
         "title": "Developments in Weber County — includes JDC Ranch",
         "url": "https://weber-county-hive.github.io/developments/"
       }
+    ],
+    "issues": [
+      "Housing & development"
+    ],
+    "legislation": [
+      {
+        "title": "Utah Code Title 17, Chapter 79 — County land use",
+        "url": "https://le.utah.gov/xcode/Title17/Chapter79/C17-79_2025110620251206.pdf",
+        "relationship": "Governing authority — county land use and development agreements."
+      }
+    ],
+    "questions": [
+      "What infrastructure obligations are assigned to developers?",
+      "What costs could be passed to future homeowners?",
+      "What changed between original and amended agreements?"
     ]
   },
   {
@@ -284,7 +351,8 @@
     "contact": "rboman@southwebercity.com",
     "contactName": "Raelyn Boman",
     "phone": "801-479-3177",
-    "publicComment": "Public hearing; general public comment up to three minutes."
+    "publicComment": "Public hearing; general public comment up to three minutes.",
+    "issues": []
   },
   {
     "id": "1128793",
@@ -302,7 +370,8 @@
     "contact": "stacey.hutchings@charterschools.utah.gov",
     "contactName": "Stacey Hutchings",
     "phone": "801-421-0105",
-    "publicComment": "Public comment listed at 9 AM."
+    "publicComment": "Public comment listed at 9 AM.",
+    "issues": []
   },
   {
     "id": "1126865",
@@ -320,6 +389,7 @@
     "contact": "adamsd@suu.edu",
     "contactName": "Dialea Adams",
     "phone": "435-865-8118",
-    "publicComment": "Check notice for participation and accommodation details."
+    "publicComment": "Check notice for participation and accommodation details.",
+    "issues": []
   }
 ]
