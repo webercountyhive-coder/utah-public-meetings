@@ -44,7 +44,8 @@
       "What relevant trustee interests were disclosed and how were recusals handled?",
       "What independent underwriting and stress testing support the project's viability?",
       "Where can residents review the Lotus Vale sources-and-uses budget, proposed bond security and underwriting assumptions?",
-      "Which projects are covered by the 4% credit reservation, and what are their amounts and affordability terms?"
+      "Which projects are covered by the 4% credit reservation, and what are their amounts and affordability terms?",
+      "What were the developer's remaining timeline and relinquishment milestones in April 2025, and which have been met?"
     ],
     "agendaItems": [
       "Trustee interest disclosures",
@@ -53,7 +54,7 @@
       "Strategic planning"
     ],
     "briefing": {
-      "summary": "The board is considering two separate resolutions: revenue bonds for Lotus Vale in Midvale (2026-39) and reservation of federal 4% housing credits (2026-40). A bond authorization or credit reservation does not establish that financing has closed or that taxpayers guarantee repayment. Historical context, not a December agenda item: July 2025 Private Activity Bond Board minutes (p. 7) identify Liberty Corner as Cowboy Partners' 200-unit affordable project at 1265 S 300 W, with $60.7 million allocated April 2024 and $5 million more July 2024. Its fifth extension passed 8–0. The $65.7 million volume cap is not proof of debt issued or taxpayer guarantees.",
+      "summary": "The board is considering two separate resolutions: revenue bonds for Lotus Vale in Midvale (2026-39) and reservation of federal 4% housing credits (2026-40). A bond authorization or credit reservation does not establish that financing has closed or that taxpayers guarantee repayment. Historical context, not a December agenda item: July 2025 Private Activity Bond Board minutes (p. 7) identify Liberty Corner as Cowboy Partners' 200-unit affordable project at 1265 S 300 W, with $60.7 million allocated April 2024 and $5 million more July 2024. Its fifth extension passed 8–0. The $65.7 million volume cap is not proof of debt issued or taxpayer guarantees. April 2025 PAB minutes show the fourth Liberty Corner extension passed 9–0 with the additional allocation subject to existing extension and relinquishment rules; no board questions or comments were recorded. July 2025 records show a fifth extension.",
       "questions": "Request the project sources-and-uses schedule, lender underwriting, affordability restrictions, trustee disclosures and bond security. What happens if rents or occupancy fall below projections?",
       "missing": "The meeting book is attached to the notice; project-level underwriting and actual guarantee terms require further review. Public packet or policy attachments are linked above/below for independent review; no formal records request is currently recommended. Liberty Corner final underwriting and closing records not yet verified.",
       "checked": "2026-12-08",
@@ -77,6 +78,10 @@
         {
           "title": "HCD annual report — pending verification",
           "url": "https://le.utah.gov/interim/2026/pdf/00004027.pdf"
+        },
+        {
+          "title": "April 9 2025 PAB minutes, page 6",
+          "url": "https://www.utah.gov/pmn/files/1296437.pdf#page=6"
         }
       ]
     }
@@ -382,7 +387,7 @@
       "Budget public hearing — planned at 7:30 PM"
     ],
     "briefing": {
-      "summary": "The council may take action on the revised Downtown East Streetcar Sewer PID document and hold a budget hearing covering all city funds around 7:30 p.m. The regular meeting packet (p. 4) proposes reducing trustees from 11 to 5, shifting certain appointments to the district board, extending the improvement deadline to December 31, 2028, transferring the determination of completion for dissolution to the board, and revising reporting. The district's 2026 budget identifies $31.648 million in original 2022A/B bond principal, senior rates of 5.75–6%, subordinate rate of 9%, and 2053 maturities. June 30, 2026 financial statements report $112,506 in debt service fund revenue, $1,733,588 interest paid and $3,322,866 ending fund balance (six-month figures, not annual results). The October 26 revised notice listed governing document changes and removal of inactive trustees; actual votes require confirmation. The April 2022 city staff memo identifies 14 petitioning entities owning 76 parcels (44.109 acres), PG Investments 2 LLC (Dakota Pacific) as sponsor, estimated sewer cost $14 million, proposed original bond ceiling $20 million and maximum levy 3 mills. The November 30, 2026 district budget hearing notice is cancelled; adoption of resolutions 2026-05 and 2026-06 is not established.",
+      "summary": "The council may take action on the revised Downtown East Streetcar Sewer PID document and hold a budget hearing covering all city funds around 7:30 p.m. The regular meeting packet (p. 4) proposes reducing trustees from 11 to 5, shifting certain appointments to the district board, extending the improvement deadline to December 31, 2028, transferring the determination of completion for dissolution to the board, and revising reporting. The district's 2026 budget identifies $31.648 million in original 2022A/B bond principal, senior rates of 5.75–6%, subordinate rate of 9%, and 2053 maturities. June 30, 2026 financial statements report $112,506 in debt service fund revenue, $1,733,588 interest paid and $3,322,866 ending fund balance (six-month figures, not annual results). The October 26 revised notice listed governing document changes and removal of inactive trustees; actual votes require confirmation. The April 2022 city staff memo identifies 14 petitioning entities owning 76 parcels (44.109 acres), PG Investments 2 LLC (Dakota Pacific) as sponsor, estimated sewer cost $14 million, proposed original bond ceiling $20 million and maximum levy 3 mills. The November 30, 2026 district budget hearing notice is cancelled; adoption of resolutions 2026-05 and 2026-06 is not established. 2026 H.B. 507 includes PID dissolution and residential property tax disclosure provisions; applicability to this district and proposed amendment needs clause-specific legal review.",
       "questions": "Ask for line-item budget changes, reasons for revisions, district debt and whether any city general funds are pledged; compare actual vote with work-session discussion. How will pledged revenues cover future debt service as reserves are used? What safeguards remain after the proposed governance changes?",
       "missing": "Final adoption, previous governing document comparison, debt exposure and implementation status remain to be verified. Locate replacement budget hearing and adopted budgets; verify current parcel ownership and audited principal.",
       "checked": "2026-12-08",
@@ -430,6 +435,10 @@
         {
           "title": "Audit-related attachment — debt schedule not confirmed",
           "url": "https://www.utah.gov/pmn/files/1357797.pdf"
+        },
+        {
+          "title": "H.B. 507 enrolled text",
+          "url": "https://le.utah.gov/Session/2026/bills/enrolled/HB0507.pdf"
         }
       ]
     },
@@ -444,7 +453,8 @@
       "What infrastructure remains incomplete and why extend the deadline to December 2028?",
       "What consequences apply if the revised deadline is missed?",
       "When will the budget hearings be rescheduled after the cancelled November 30 notice?",
-      "Where are the adopted district budgets or replacement hearing notice, and what was the final council vote?"
+      "Where are the adopted district budgets or replacement hearing notice, and what was the final council vote?",
+      "How does the proposed governing document comply with the applicable 2026 H.B. 507 dissolution and disclosure provisions?"
     ]
   },
   {
@@ -518,7 +528,7 @@
       "Public infrastructure district policy amendment"
     ],
     "briefing": {
-      "summary": "The posted agenda also includes a community development block grant hearing, development agreement near 1500 W 725 N, budget changes, wastewater clarifier, trail bids and proposed amendments to the city's PID policy.",
+      "summary": "The posted agenda also includes a community development block grant hearing, development agreement near 1500 W 725 N, budget changes, wastewater clarifier, trail bids and proposed amendments to the city's PID policy. A separate hearing notice confirms the development agreement near 1500 W 725 N would delay installation of public improvements.",
       "questions": "Ask for PID policy redlines, debt and taxpayer safeguards, filtration plant alternatives, project costs and funding sources; clarify parking impacts for businesses and residents.",
       "missing": "Grant application, contracts, bids and policy amendments require packet review. Public packet or policy attachments are linked above/below for independent review; no formal records request is currently recommended.",
       "checked": "2026-12-08",
@@ -534,12 +544,17 @@
         {
           "title": "December 9 complete council packet — pending full review",
           "url": "https://www.utah.gov/pmn/files/1528655.pdf"
+        },
+        {
+          "title": "Separate hearing notice",
+          "url": "https://www.utah.gov/pmn/sitemap/notice/1125277.html"
         }
       ]
     },
     "questions": [
       "What are the proposed PID policy changes, and where is the redline?",
-      "What are the grant amount, filtration alternatives, contract estimates and competing bids?"
+      "What are the grant amount, filtration alternatives, contract estimates and competing bids?",
+      "Which public improvements would be deferred, until when, and what security guarantees completion?"
     ]
   },
   {
@@ -1001,7 +1016,7 @@
     "description": "Smith Entertainment Group — Delta Center and Salt Palace block development agreement; Planned development ordinance amendments",
     "status": "Scheduled",
     "briefing": {
-      "summary": "Smith Entertainment Group requests a development agreement covering the Delta Center and most of the block directly east, excluding privately owned land there. Requested changes concern building setbacks, design review, parking, street design, trees and signage.",
+      "summary": "Smith Entertainment Group requests a development agreement covering the Delta Center and most of the block directly east, excluding privately owned land there. Requested changes concern building setbacks, design review, parking, street design, trees and signage. City planning identifies case PLNPCM2026-00887 as a project-specific agreement required by the 2024 participation agreement; it does not amend D-4 rules citywide. The city has published a staff report, development agreement, design, signage, technical and utility materials.",
       "questions": "Compare the agreement with existing zoning; ask how public streets, pedestrian access, public funding and enforceable developer obligations are treated. For planned development code changes, request citywide impact analysis.",
       "missing": "Financial commitments and final agreement terms not established by the notice.",
       "checked": "2026-12-08",
@@ -1009,12 +1024,21 @@
         {
           "title": "Official meeting notice / committee page",
           "url": "https://www.utah.gov/pmn/sitemap/notice/1126122.html"
+        },
+        {
+          "title": "Official project overview and materials",
+          "url": "https://www.slc.gov/planning/2026/10/16/openhouse2026-00887/"
+        },
+        {
+          "title": "Planning commission staff reports",
+          "url": "https://www.slc.gov/pc/"
         }
       ]
     },
     "questions": [
       "What public financial commitments, design exceptions and enforceable developer obligations are in the proposed agreement?",
-      "Where is the final agreement and comparison to existing zoning?"
+      "Where is the final agreement and comparison to existing zoning?",
+      "How do the project-specific zoning concessions and utility agreement affect public costs, access and enforceable community benefits?"
     ]
   },
   {
@@ -1183,7 +1207,7 @@
     "status": "Scheduled",
     "online": "https://us06web.zoom.us/j/83896786911",
     "briefing": {
-      "summary": "DataBank seeks a conditional-use approval for a proposed data center on 56.6 acres. Other requests cover townhomes (27 units/3.21 acres), industrial zoning and outdoor storage, fleet storage rules, warehouse permits and subdivisions.",
+      "summary": "DataBank seeks a conditional-use approval for a proposed data center on 56.6 acres. Other requests cover townhomes (27 units/3.21 acres), industrial zoning and outdoor storage, fleet storage rules, warehouse permits and subdivisions. The applicant's updated letter of intent identifies Project NEBO as a 60–72 MW critical IT data center, with discussions underway with Rocky Mountain Power and Kearns Improvement District for utilities. This is IT load, not verified total facility demand. Utah HB 76 (2026) requires reporting for qualifying new large data centers; applicability depends on size, water demand and construction timing.",
       "questions": "Ask for power demand, water/cooling design, backup generators, noise, utility cost allocation, tax incentives and enforceable conditions. For housing and industrial proposals, ask about traffic, utility capacity and buffers.",
       "missing": "Staff packet and data-center resource requirements not yet reviewed; water or power consumption cannot be inferred from acreage.",
       "checked": "2026-12-08",
@@ -1191,12 +1215,21 @@
         {
           "title": "Official meeting notice / committee page",
           "url": "https://www.utah.gov/pmn/sitemap/notice/1127669.html"
+        },
+        {
+          "title": "Applicant letter of intent",
+          "url": "https://ob.wvc-ut.gov/OnBaseAgendaOnline/Documents/DownloadFileBytes/LETTER%20OF%20INTENT.PDF.pdf?documentType=1&isAttachment=True&isSection=False&itemId=55895&meetingId=8500&publishId=106723"
+        },
+        {
+          "title": "Utah Division of Water Rights — reporting requirements",
+          "url": "https://www.waterrights.utah.gov/data-centers/"
         }
       ]
     },
     "questions": [
       "What are the data center's projected peak and annual electricity and water demands, cooling technology, generator emissions and utility upgrade costs?",
-      "Where are the staff analyses, site plans and enforceable permit conditions for each agenda application?"
+      "Where are the staff analyses, site plans and enforceable permit conditions for each agenda application?",
+      "What is the total facility electrical load, not just critical IT load, and has any required HB 76 notification or water report been filed?"
     ]
   },
   {
