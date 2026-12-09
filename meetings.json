@@ -33,6 +33,12 @@
       "What happens if a financed development defaults?",
       "How are trustee conflicts disclosed and managed?",
       "Who bears financial losses?"
+    ],
+    "agendaItems": [
+      "Trustee interest disclosures",
+      "Lotus Vale revenue bonds",
+      "Federal 4% housing tax credits",
+      "Strategic planning"
     ]
   },
   {
@@ -113,6 +119,10 @@
     "publicComment": "Request Zoom access before 5 PM; two public hearings.",
     "issues": [
       "Water & Great Salt Lake"
+    ],
+    "agendaItems": [
+      "Outdoor irrigation water requirements — public hearing",
+      "0.1% RAP tax — public hearing"
     ]
   },
   {
@@ -135,6 +145,10 @@
     "issues": [
       "Public infrastructure districts",
       "Water & Great Salt Lake"
+    ],
+    "agendaItems": [
+      "Budget amendments",
+      "Downtown East Streetcar Sewer PID governing document"
     ]
   },
   {
@@ -156,6 +170,10 @@
     "publicComment": "Public comments and budget hearing at 7:30 PM or later.",
     "issues": [
       "Public infrastructure districts"
+    ],
+    "agendaItems": [
+      "PID governing document",
+      "Budget public hearing — planned at 7:30 PM"
     ]
   },
   {
@@ -177,6 +195,10 @@
     "publicComment": "Zoom registration available; contact council for comment procedures.",
     "issues": [
       "Government transparency"
+    ],
+    "agendaItems": [
+      "POST Council business",
+      "Disciplinary cases"
     ]
   },
   {
@@ -198,6 +220,11 @@
     "publicComment": "Work meeting; check notice for participation.",
     "issues": [
       "Water & Great Salt Lake"
+    ],
+    "agendaItems": [
+      "Business licenses",
+      "Parking",
+      "Cedar Canyon Springs filtration plant location"
     ]
   },
   {
@@ -218,7 +245,12 @@
     "publicComment": "Public comments limited to two minutes unless approved otherwise.",
     "contact": "commissionclerk@utahcounty.gov",
     "packet": "https://www.utah.gov/pmn/files/1529333.pdf",
-    "issues": []
+    "issues": [],
+    "agendaItems": [
+      "Tax adjustments",
+      "Warrant register",
+      "County business"
+    ]
   },
   {
     "id": "LEG-EOJC-20261209",
@@ -257,6 +289,9 @@
     "publicComment": "Public hearing on site development standards.",
     "issues": [
       "Housing & development"
+    ],
+    "agendaItems": [
+      "Proposed amendments to site development standards — public hearing"
     ]
   },
   {
@@ -278,6 +313,10 @@
     "publicComment": "Contact board for participation details; proceedings include disciplinary matters.",
     "issues": [
       "Government transparency"
+    ],
+    "agendaItems": [
+      "Licensing board administrative business",
+      "Disciplinary proceedings"
     ]
   },
   {
@@ -333,6 +372,15 @@
       "What infrastructure obligations are assigned to developers?",
       "What costs could be passed to future homeowners?",
       "What changed between original and amended agreements?"
+    ],
+    "agendaItems": [
+      "Powder Mountain — development agreement",
+      "Westbridge Meadows — McFarland property rezone",
+      "Westbridge Meadows — Price property rezone",
+      "Lomond View — 454 lots",
+      "JDC Ranch — 83 units",
+      "West Creek — rezone",
+      "Cameron Pointe — rezone"
     ]
   },
   {
@@ -352,7 +400,10 @@
     "contactName": "Raelyn Boman",
     "phone": "801-479-3177",
     "publicComment": "Public hearing; general public comment up to three minutes.",
-    "issues": []
+    "issues": [],
+    "agendaItems": [
+      "General Plan transportation map — public hearing"
+    ]
   },
   {
     "id": "1128793",
@@ -371,7 +422,12 @@
     "contactName": "Stacey Hutchings",
     "phone": "801-421-0105",
     "publicComment": "Public comment listed at 9 AM.",
-    "issues": []
+    "issues": [],
+    "agendaItems": [
+      "2027 legislation",
+      "Credit enhancement",
+      "Startup grant policy"
+    ]
   },
   {
     "id": "1126865",
@@ -390,6 +446,12 @@
     "contactName": "Dialea Adams",
     "phone": "435-865-8118",
     "publicComment": "Check notice for participation and accommodation details.",
-    "issues": []
+    "issues": [],
+    "agendaItems": [
+      "Policies",
+      "New programs",
+      "Investment report",
+      "Strategic plan"
+    ]
   }
 ]
