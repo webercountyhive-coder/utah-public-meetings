@@ -822,6 +822,10 @@
         {
           "title": "December 10 planning packet — pending full review",
           "url": "https://www.utah.gov/pmn/files/1527275.pdf"
+        },
+        {
+          "title": "Price property separate hearing notice — previously approved density",
+          "url": "https://www.utah.gov/pmn/sitemap/notice/1126206.html"
         }
       ]
     }
@@ -848,7 +852,7 @@
       "General Plan transportation map — public hearing"
     ],
     "briefing": {
-      "summary": "The planning commission has a public hearing and action item on the general plan transportation map, followed by discussion of broader plan changes.",
+      "summary": "The planning commission has a public hearing and action item on the general plan transportation map, followed by discussion of broader plan changes. The separate hearing notice identifies a conceptual road network between Harvest Park and Cottonwood Cove, north of South Weber Drive.",
       "questions": "Compare old and proposed maps: road alignments, property access, right-of-way, traffic forecasts, safety and funding. Ask what adoption does and does not authorize.",
       "missing": "Map redlines, cost estimates and affected parcels not yet verified.",
       "checked": "2026-12-08",
@@ -856,11 +860,16 @@
         {
           "title": "Official meeting notice / committee page",
           "url": "https://www.utah.gov/pmn/sitemap/notice/1128607.html"
+        },
+        {
+          "title": "Separate hearing notice and map exhibit",
+          "url": "https://www.utah.gov/pmn/sitemap/notice/1126603.html"
         }
       ]
     },
     "questions": [
-      "Where can residents compare current and proposed transportation maps and see affected parcels, right-of-way requirements and project costs?"
+      "Where can residents compare current and proposed transportation maps and see affected parcels, right-of-way requirements and project costs?",
+      "Which properties between Harvest Park and Cottonwood Cove would be affected, and who would fund the road connections?"
     ]
   },
   {
