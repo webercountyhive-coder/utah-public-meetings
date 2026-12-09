@@ -356,6 +356,22 @@
       {
         "title": "Developments in Weber County — includes JDC Ranch",
         "url": "https://weber-county-hive.github.io/developments/"
+      },
+      {
+        "title": "Lomond View — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#lomond-view"
+      },
+      {
+        "title": "JDC Ranch — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#jdc-ranch"
+      },
+      {
+        "title": "West Creek — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#west-creek"
+      },
+      {
+        "title": "Cameron Pointe — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#cameron-pointe"
       }
     ],
     "issues": [
@@ -377,10 +393,22 @@
       "Powder Mountain — development agreement",
       "Westbridge Meadows — McFarland property rezone",
       "Westbridge Meadows — Price property rezone",
-      "Lomond View — 454 lots",
-      "JDC Ranch — 83 units",
-      "West Creek — rezone",
-      "Cameron Pointe — rezone"
+      {
+        "title": "Lomond View — 454 lots",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#lomond-view"
+      },
+      {
+        "title": "JDC Ranch — 83 units",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#jdc-ranch"
+      },
+      {
+        "title": "West Creek — rezone",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#west-creek"
+      },
+      {
+        "title": "Cameron Pointe — rezone",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#cameron-pointe"
+      }
     ]
   },
   {
