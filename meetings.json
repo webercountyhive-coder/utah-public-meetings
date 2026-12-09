@@ -450,11 +450,49 @@
     "contactName": "Stacey Hutchings",
     "phone": "801-421-0105",
     "publicComment": "Public comment listed at 9 AM.",
-    "issues": [],
+    "issues": [
+      "Government transparency"
+    ],
     "agendaItems": [
-      "2027 legislation",
-      "Credit enhancement",
-      "Startup grant policy"
+      {
+        "title": "10:45 AM — 2027 legislation",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/charter-school-financing.html#legislation"
+      },
+      {
+        "title": "2:30 PM — Credit enhancement policy",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/charter-school-financing.html#credit"
+      },
+      {
+        "title": "2:30 PM — Startup grant policy, procedures and application",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/charter-school-financing.html#grants"
+      }
+    ],
+    "related": [
+      {
+        "title": "Charter school financing: grants, debt and 2027 legislation",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/charter-school-financing.html"
+      },
+      {
+        "title": "November 12 board minutes — proposed policy amendments",
+        "url": "https://www.utah.gov/pmn/files/1517697.pdf#page=5"
+      }
+    ],
+    "legislation": [
+      {
+        "title": "2025 H.B. 219 — Charter School Funding Revisions",
+        "url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0219.pdf",
+        "relationship": "Governing context: credit enhancement and $4 million reserve transfer"
+      },
+      {
+        "title": "2026 S.B. 186 — Charter School Modifications",
+        "url": "https://le.utah.gov/Session/2026/bills/enrolled/SB0186.pdf",
+        "relationship": "Related enacted funding study; specific 2027 agenda bills unverified"
+      },
+      {
+        "title": "Utah Code §53F-2-705 — Startup grants",
+        "url": "https://le.utah.gov/xcode/Title53F/Chapter2/53F-2-S705.html",
+        "relationship": "Governing authority"
+      }
     ]
   },
   {
