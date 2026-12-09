@@ -1,0 +1,265 @@
+[
+  {
+    "id": "rhonda-pregeant",
+    "name": "Rhonda Pregeant",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1128803",
+        "organization": "Utah Housing Corporation",
+        "area": "Statewide",
+        "email": "rpregeant@uthc.org",
+        "phone": "801-902-8200",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128803.html"
+      }
+    ]
+  },
+  {
+    "id": "ariel-andrus",
+    "name": "Ariel Andrus",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1128875",
+        "organization": "South Salt Lake City Council work meeting",
+        "area": "Salt Lake County",
+        "email": "sramirez@sslc.gov",
+        "phone": "801-483-6019",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128875.html"
+      },
+      {
+        "meetingId": "1128877",
+        "organization": "South Salt Lake City Council regular meeting",
+        "area": "Salt Lake County",
+        "email": "sramirez@sslc.gov",
+        "phone": "801-483-6019",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128877.html"
+      }
+    ]
+  },
+  {
+    "id": "julie-gomez",
+    "name": "Julie Gomez",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1129035",
+        "organization": "Peace Officer Standards and Training Council",
+        "area": "Statewide",
+        "email": "juliegomez@utah.gov",
+        "phone": "801-256-2324",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129035.html"
+      }
+    ]
+  },
+  {
+    "id": "amber-ray",
+    "name": "Amber Ray",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1129227",
+        "organization": "Cedar City Council work meeting",
+        "area": "Iron County",
+        "email": "ramber@cedarcityut.gov",
+        "phone": "435-865-5106",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129227.html"
+      }
+    ]
+  },
+  {
+    "id": "lauren-bell",
+    "name": "Lauren Bell",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "LEG-EOJC-20261209",
+        "organization": "Elected Officials and Judicial Compensation Commission",
+        "area": "Statewide",
+        "email": "lbell@le.utah.gov",
+        "phone": "",
+        "source": "https://le.utah.gov/committee/committee.jsp?com=speejc&year=2026"
+      }
+    ]
+  },
+  {
+    "id": "jeff-busjahn",
+    "name": "Jeff Busjahn",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1125885",
+        "organization": "Board of Nursing and Certified Nurse Midwives",
+        "area": "Statewide",
+        "email": "jbusjahn@utah.gov",
+        "phone": "801-530-6628",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1125885.html"
+      }
+    ]
+  },
+  {
+    "id": "marta-borchert",
+    "name": "Marta Borchert",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1128393",
+        "organization": "Weber County Planning Commission",
+        "area": "Weber County",
+        "email": "mborchert@webercountyutah.gov",
+        "phone": "801-399-8761",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128393.html"
+      }
+    ]
+  },
+  {
+    "id": "raelyn-boman",
+    "name": "Raelyn Boman",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1128607",
+        "organization": "South Weber Planning Commission",
+        "area": "Davis County",
+        "email": "rboman@southwebercity.com",
+        "phone": "801-479-3177",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128607.html"
+      }
+    ]
+  },
+  {
+    "id": "stacey-hutchings",
+    "name": "Stacey Hutchings",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1128793",
+        "organization": "Utah State Charter School Board",
+        "area": "Statewide",
+        "email": "stacey.hutchings@charterschools.utah.gov",
+        "phone": "801-421-0105",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128793.html"
+      }
+    ]
+  },
+  {
+    "id": "dialea-adams",
+    "name": "Dialea Adams",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1126865",
+        "organization": "Southern Utah University Board of Trustees",
+        "area": "Iron County",
+        "email": "adamsd@suu.edu",
+        "phone": "435-865-8118",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1126865.html"
+      }
+    ]
+  },
+  {
+    "id": "aubrey-clark",
+    "name": "Aubrey Clark",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1126122",
+        "organization": "Salt Lake City Planning Commission",
+        "area": "Salt Lake County",
+        "email": "aubrey.clark@slc.gov",
+        "phone": "801-535-7759",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1126122.html"
+      }
+    ]
+  },
+  {
+    "id": "maryann-dehaven",
+    "name": "Maryann DeHaven",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1128823",
+        "organization": "Draper Planning Commission",
+        "area": "Salt Lake County",
+        "email": "maryann.dehaven@draperutah.gov",
+        "phone": "801-576-6391",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128823.html"
+      }
+    ]
+  },
+  {
+    "id": "michael-jensen",
+    "name": "Michael Jensen",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1115433",
+        "organization": "Ventana Resort Village PID Board",
+        "area": "Washington County",
+        "email": "mjensen@snowjensen.com",
+        "phone": "435-628-3688",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1115433.html"
+      }
+    ]
+  },
+  {
+    "id": "steve-pastorik",
+    "name": "Steve Pastorik",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1127669",
+        "organization": "West Valley City Planning Commission",
+        "area": "Salt Lake County",
+        "email": "steve.pastorik@wvc-ut.gov",
+        "phone": "801-963-3545",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1127669.html"
+      }
+    ]
+  },
+  {
+    "id": "mindi-edstrom",
+    "name": "Mindi Edstrom",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1128447",
+        "organization": "Kaysville Planning Commission",
+        "area": "Davis County",
+        "email": "medstrom@kaysville.gov",
+        "phone": "",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128447.html"
+      }
+    ]
+  },
+  {
+    "id": "ben-muhlestein",
+    "name": "Ben Muhlestein",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1129151",
+        "organization": "Blanding Planning Commission",
+        "area": "San Juan County",
+        "email": "bmuhlestein@blanding-ut.gov",
+        "phone": "435-678-2791",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129151.html"
+      }
+    ]
+  },
+  {
+    "id": "dana-lazcanotegui",
+    "name": "Dana Lazcanotegui",
+    "role": "Contact listed in meeting notice",
+    "entries": [
+      {
+        "meetingId": "1127921",
+        "organization": "Smithfield City Council and Planning Commission workshop",
+        "area": "Cache County",
+        "email": "dlazcanotegui@smithfieldutah.gov",
+        "phone": "435-792-7997",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1127921.html"
+      }
+    ]
+  }
+]
