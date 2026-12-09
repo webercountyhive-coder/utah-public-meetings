@@ -32,7 +32,17 @@
       "What underwriting and debt coverage standards must projects meet?",
       "What happens if a financed development defaults?",
       "How are trustee conflicts disclosed and managed?",
-      "Who bears financial losses?"
+      "Who bears financial losses?",
+      "What is Liberty Corner's current development budget, including land, construction, financing, developer and contractor fees?",
+      "What rents, occupancy and debt service coverage assumptions support permanent financing?",
+      "Of $65.7 million in allocated bond capacity, how much has been issued or closed?",
+      "How much tax-credit equity, private equity and other public funding is committed?",
+      "Why was another $5 million allocated and what milestones remained outstanding at each extension?",
+      "Have further extensions occurred and what criteria would trigger denial or reallocation?",
+      "Who bears losses if financing fails, and what guarantees protect public resources?",
+      "When are developer fees paid and what contractual recovery provisions apply?",
+      "What relevant trustee interests were disclosed and how were recusals handled?",
+      "What independent underwriting and stress testing support the project's viability?"
     ],
     "agendaItems": [
       "Trustee interest disclosures",
@@ -107,6 +117,14 @@
     "agendaItems": [
       "Daybreak Affordable Phase I — tax-exempt mortgage financing",
       "Citizens West 3 — proposed mortgage loan up to $1,504,373"
+    ],
+    "questions": [
+      "Daybreak: Why did financing authorization change from $39.05 million proposed to $35.5 million revised, and unit count from 203 to 204?",
+      "Daybreak: Was projected tax-credit equity secured and has permanent financing closed?",
+      "Daybreak: Did revised terms change UHC exposure?",
+      "Citizens West 3: Why was the anticipated federal funding unavailable and which replacement financing source was selected?",
+      "Citizens West 3: If UHC balance-sheet financing is used, what resources support it and how does it affect aggregate exposure?",
+      "Are other projects encountering similar financing changes?"
     ]
   },
   {
@@ -308,7 +326,19 @@
           "url": "https://www.utah.gov/pmn/files/1357797.pdf"
         }
       ]
-    }
+    },
+    "questions": [
+      "Why reduce the board from 11 to five, and who will retain seats?",
+      "Why transfer vacancy appointments and the determination of completion for dissolution to the district board?",
+      "When will residents elect trustees?",
+      "Which interlocal protections would be overridden, and what oversight remains with the city?",
+      "Why did original proposed bond ceiling of $20 million lead to $31.648 million of issued bonds?",
+      "What principal remains outstanding, what revenue is pledged, and what happens when reserves decline?",
+      "What is the current and maximum levy, and can city taxpayers or sewer customers bear a shortfall?",
+      "What infrastructure remains incomplete and why extend the deadline to December 2028?",
+      "What consequences apply if the revised deadline is missed?",
+      "When will the budget hearings be rescheduled after the cancelled November 30 notice?"
+    ]
   },
   {
     "id": "1128877",
@@ -385,7 +415,19 @@
           "url": "https://www.utah.gov/pmn/files/1357797.pdf"
         }
       ]
-    }
+    },
+    "questions": [
+      "Why reduce the board from 11 to five, and who will retain seats?",
+      "Why transfer vacancy appointments and the determination of completion for dissolution to the district board?",
+      "When will residents elect trustees?",
+      "Which interlocal protections would be overridden, and what oversight remains with the city?",
+      "Why did original proposed bond ceiling of $20 million lead to $31.648 million of issued bonds?",
+      "What principal remains outstanding, what revenue is pledged, and what happens when reserves decline?",
+      "What is the current and maximum levy, and can city taxpayers or sewer customers bear a shortfall?",
+      "What infrastructure remains incomplete and why extend the deadline to December 2028?",
+      "What consequences apply if the revised deadline is missed?",
+      "When will the budget hearings be rescheduled after the cancelled November 30 notice?"
+    ]
   },
   {
     "id": "1129035",
