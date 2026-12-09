@@ -69,14 +69,18 @@
       "Housing & development"
     ],
     "briefing": {
-      "summary": "The October 22 agenda included tax-exempt mortgage financing for Daybreak Affordable Phase I (204 units) and a proposed loan up to $1,504,373 for Citizens West 3.",
+      "summary": "The October 22 agenda included tax-exempt mortgage financing for Daybreak Affordable Phase I (204 units) and a proposed loan up to $1,504,373 for Citizens West 3. Approved minutes show up to $35.5 million in Daybreak bond reissuance; staff cited interest rates as the primary reason for financing changes. Citizens West 3 (30 units) lost its expected federal financing source; UHC balance-sheet or Federal Home Loan Bank financing was proposed. Both resolutions passed.",
       "questions": "Compare approved minutes, financing terms, closing dates and subsequent changes; ask whether any obligations are backed by public funds.",
-      "missing": "Approved minutes and recordings are posted; votes and financing outcomes have not been independently extracted.",
+      "missing": "Actual loan closings, final financing source, underwriting terms and guarantees remain unverified.",
       "checked": "2026-12-08",
       "sources": [
         {
           "title": "Official meeting notice / committee page",
           "url": "https://www.utah.gov/pmn/sitemap/notice/1116685.html"
+        },
+        {
+          "title": "Approved October 22 minutes — pages 3–5",
+          "url": "https://www.utah.gov/pmn/files/1521303.pdf#page=3"
         }
       ]
     },
@@ -234,9 +238,9 @@
       "Downtown East Streetcar Sewer PID governing document"
     ],
     "briefing": {
-      "summary": "The work session discusses a second amended governing document for the Downtown East Streetcar Sewer PID and changes to the current fiscal-year city budget. A PID can finance infrastructure through debt and district revenues.",
+      "summary": "The work session discusses a second amended governing document for the Downtown East Streetcar Sewer PID and changes to the current fiscal-year city budget. A PID can finance infrastructure through debt and district revenues. The regular meeting packet (p. 4) proposes reducing trustees from 11 to 5, shifting certain appointments to the district board, extending the improvement deadline to December 31, 2028, transferring the determination of completion for dissolution to the board, and revising reporting.",
       "questions": "Compare the original and amended district documents: boundaries, debt limits, tax/assessment powers, repayment source, board appointments and city obligations.",
-      "missing": "The exact changes and financial exposure require the governing document and budget amendment packet.",
+      "missing": "Final adoption, previous governing document comparison, debt exposure and implementation status remain to be verified.",
       "checked": "2026-12-08",
       "sources": [
         {
@@ -246,6 +250,10 @@
         {
           "title": "Utah Legislature — public infrastructure district background",
           "url": "https://budget.utah.gov/power-of-pids/"
+        },
+        {
+          "title": "December 9 regular meeting packet — proposed changes, page 4",
+          "url": "https://www.utah.gov/pmn/files/1528177.pdf#page=4"
         }
       ]
     }
@@ -275,9 +283,9 @@
       "Budget public hearing — planned at 7:30 PM"
     ],
     "briefing": {
-      "summary": "The council may take action on the revised Downtown East Streetcar Sewer PID document and hold a budget hearing covering all city funds around 7:30 p.m.",
+      "summary": "The council may take action on the revised Downtown East Streetcar Sewer PID document and hold a budget hearing covering all city funds around 7:30 p.m. The regular meeting packet (p. 4) proposes reducing trustees from 11 to 5, shifting certain appointments to the district board, extending the improvement deadline to December 31, 2028, transferring the determination of completion for dissolution to the board, and revising reporting.",
       "questions": "Ask for line-item budget changes, reasons for revisions, district debt and whether any city general funds are pledged; compare actual vote with work-session discussion.",
-      "missing": "Final amended documents and votes not yet verified.",
+      "missing": "Final adoption, previous governing document comparison, debt exposure and implementation status remain to be verified.",
       "checked": "2026-12-08",
       "sources": [
         {
@@ -287,6 +295,10 @@
         {
           "title": "Utah Legislature — public infrastructure district background",
           "url": "https://budget.utah.gov/power-of-pids/"
+        },
+        {
+          "title": "December 9 regular meeting packet — proposed changes, page 4",
+          "url": "https://www.utah.gov/pmn/files/1528177.pdf#page=4"
         }
       ]
     }
