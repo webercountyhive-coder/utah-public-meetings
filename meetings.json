@@ -2606,5 +2606,605 @@
       }
     ],
     "verifiedOn": "2026-12-11"
+  },
+  {
+    "id": "1130653",
+    "title": "Weber County — Meeting of the Board of Commissioners of Weber County Utah",
+    "body": "Weber County Commission",
+    "area": "Weber County",
+    "date": "2026-12-14",
+    "time": "01:00 PM MT",
+    "location": "2380 Washington Blvd Weber County Commission Office, Ste. 360 Ogden, UT 84401 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+    "contact": "shalacy@co.weber.ut.us",
+    "phone": "8013998406",
+    "description": "Work session discusses Powder Mountain’s agreement and Summit Pass vacation; West Creek’s 29.6 acres, Cameron Pointe’s 5.17 acres, and Westbridge’s 287.05-acre McFarland and 129.58-acre Price proposals. Also covers elections HAVA funds, budget amendments and 2027 curling; no public comments will be taken.",
+    "sourceAgenda": "NOTICE OF MEETINGS OF THE BOARD OF COMMISSIONERS OF WEBER COUNTY, UTAH PUBLIC NOTICE is hereby given that the Board of Commissioners of Weber County, Utah, will hold a Work Session meeting in person at the Commission Office, Conference Room #365, 2380 Washington Blvd. Ste. 360, Ogden, UT from 1:00 p.m. to 4:15 p.m. on Monday, December 14, 2026 THIS IS A PUBLIC MEETING, NOT A PUBLIC HEARING. NO PUBLIC COMMENTS WILL BE TAKEN The agenda for the meeting consists of the following: 1. Discussion and/or action for approval of minutes for the Commission Work Session held on December 7, 2026 2. Discussion regarding Elections HAVA Funds 3. Discussion regarding an amended and restated development agreement for Powder Mountain (Summit Mountain Holding Group) 4. Discussion on the vacation of Summit Pass road and the conditions of approval 5. Discussion regarding a proposal to rezone 29.6 acres from A-2 to R1-15 for West Creek Development, located at approximately 6150 West 900 South 6. Discussion regarding a proposal to rezone 5.17 acres from A-1 to R1-15 for Cameron Pointe Development, located at approximately 2375 South 3925 West 7. Discussion regarding Rezone of approximately 287.05 acres (McFarland property) from A-2 to R3-A and O-1 with the Master Planned Development Overlay Zone (MPDOZ), and an amended and restated Westbridge Meadows Master Development Agreement 8. Discussion regarding a rezone of approximately 129.58 acres (Price property) west of 7500 West from A-2 and A-3 to R3-A with the Master Planned Development Overlay Zone (MPDOZ), and inclusion in the Westbridge Meadows Master Planned Community under the amended and restated development agreement 9. Discussion regarding Budget Amendments 10. Discussion regarding Appointment to Judicial Nominating Committee 11. Closed session to discuss reasonably imminent or pending litigation 12. Discussion regarding Women's World Curling 2027 13. Adjourn CERTIFICATE OF POSTING The undersigned, duly appointed Executive Assistant in the County Commission Office, does hereby certify that the above Notice and Agenda were posted as required by law, on the 11th day of December 2026. ____________________ Kristy Bingham",
+    "publicComment": "No public comments will be taken.",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Elections HAVA funds",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Powder Mountain amended/restated agreement",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/weber-december-14-15-sequence.md"
+      },
+      {
+        "title": "Summit Pass road vacation conditions",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "West Creek rezone — 29.6 acres",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/weber-december-14-15-sequence.md"
+      },
+      {
+        "title": "Cameron Pointe rezone — 5.17 acres",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Westbridge McFarland rezone — 287.05 acres",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/weber-december-14-15-sequence.md"
+      },
+      {
+        "title": "Westbridge Price rezone — 129.58 acres",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/weber-december-14-15-sequence.md"
+      },
+      {
+        "title": "Budget amendments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Judicial nominating appointment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Closed litigation session",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Women’s World Curling 2027",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130653.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval.",
+    "related": [
+      {
+        "title": "Westbridge Meadows: About 417 More Acres Up for a Hearing",
+        "url": "https://weber-county-hive.github.io/Transparency/westbridge-meadows.html"
+      },
+      {
+        "title": "Westbridge Meadows, in Plain Words",
+        "url": "https://weber-county-hive.github.io/Transparency/westbridge-meadows-plain.html"
+      },
+      {
+        "title": "Powder Mountain’s Rewritten Agreement",
+        "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"
+      },
+      {
+        "title": "Powder Mountain’s New Deal, in Plain Words",
+        "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html"
+      },
+      {
+        "title": "Developments in Weber County — includes JDC Ranch",
+        "url": "https://weber-county-hive.github.io/developments/"
+      },
+      {
+        "title": "Lomond View — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#lomond-view"
+      },
+      {
+        "title": "JDC Ranch — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#jdc-ranch"
+      },
+      {
+        "title": "West Creek — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#west-creek"
+      },
+      {
+        "title": "Cameron Pointe — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#cameron-pointe"
+      }
+    ]
+  },
+  {
+    "id": "1122057",
+    "title": "Farr West — Planning Commission Meeting",
+    "body": "Planning Commission",
+    "area": "Weber County",
+    "date": "2026-11-12",
+    "time": "06:30 PM MT",
+    "location": "1896 N 1800 W Farr West, UT 84404 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1122057.html",
+    "packet": "https://www.utah.gov/pmn/files/1532055.pdf",
+    "contact": "notapplicable@noemailprovided.gov",
+    "phone": "NULL",
+    "description": "Updated past November 12 agenda considered Longhorn Steakhouse, Olive Garden and Weber Fire’s training facility site plans, site-development standards and subdivision/frontage rules. An updated notice does not establish the outcome of those proposals.",
+    "sourceAgenda": "Notice is hereby given that the Planning Commission of Farr West City will hold their regular meeting at 6:30 pm on Thursday, November 12, 2026 at the Farr West City Hall, 1896 North 1800 West, Farr West Call to Order -Chairman Lyle Earl 1. Opening Ceremony a. Pledge of Allegiance b. Prayer 2. Comments/Reports a. Public Comments (2 minutes) b. Report from City Council 3. Business Items a. Recommendation to the City Council approval or denial of the site plan for Longhorn Steakhouse located on lot 10 of the Farr West Landing Subdivision b. Recommendation to the City Council approval or denial of the site plan for Olive Garden located on lot 11 of the Farr West Landing Subdivision c. Recommendation to the City Council approval or denial of the Weber Fire District training facility located at 2023 West 1300 North d. Set a public hearing for December 10, 2026 to consider proposed amendments to the Site Development standards, as recommended by the City Building Official, incorporating revised language reviews and approved by the City Attorney e. Discussion and action regarding zoning requests to subdivide lots within established subdivision, updating minimum lot frontage requirements and compliance to existing zoning requirements 4. Consent Items a. Approval of minutes dated October 22, 2026 5. Chairman/Commission Follow-up a. Report on Assignments 6. Adjournment",
+    "publicComment": "NA",
+    "status": "Past notice",
+    "agendaItems": [
+      {
+        "title": "Updated past November 12 agenda considered Longhorn Steakhouse, Olive Garden and Weber Fire’s training facility site plans, site-development standards and subdivision/frontage rules. An updated notice does not establish the outcome of those proposals.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1122057.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
+  },
+  {
+    "id": "1130517",
+    "title": "Ogden — Public Notice",
+    "body": "City Council, Redevelopment Agency, Municipal Building Authority",
+    "area": "Weber County",
+    "date": "2026-12-11",
+    "time": "11:26 AM MT",
+    "location": "2549 Washington Blvd. Suite 210 Ogden, UT 84401 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130517.html",
+    "packet": "https://www.utah.gov/pmn/files/1532137.pdf",
+    "contact": "recorders@ogdencity.com",
+    "phone": "(801)629-8150",
+    "description": "Publishes adoption of Wildcat Square’s plan/budget for 6.626 acres on Weber State’s campus, under Ordinance 2026-20 adopted November 17. Ordinance text lists November 25 as effective, while this notice was posted December 11; publication dates require reconciliation.",
+    "sourceAgenda": "NOTICE OF ADOPTION OF ORDINANCE 2026-20 BY THE OGDEN CITY COUNCIL Pursuant to Utah Code Ann. §17C-5-111 et seq. (2021), the Ogden City Council (the 'City') is providing this notice with respect to Ordinance 2026-20 which was passed by the City Council on November 17, 2026, adopting the Plan and Budget for the Wildcat Square Community Reinvestment Project Area (the 'Plan'), as approved by the Ogden City Redevelopment Agency (the 'Agency') on the same date, and directing that the Notice of Adoption be given as required by law. In summary, the Plan and Budget outlines the anticipated community development activities within the boundaries of the Project Area, with potential public investment using, but not limited to, tax increment revenues. The boundaries of the Project Area include approximately 6.626 acres generally bounded by Village Drive, Playfield Way, and West Campus Drive and includes property on the Weber State University campus. LEGAL DESCRIPTION OF WILDCAT SQUARE COMMUNITY REINVESTMENT AREA BOUNDARY A part of the Northwest Quarter of Section 10, Township 5 North, Range 1 West, Salt Lake Base and Meridian, U.S. Survey, in Ogden City, Weber County, Utah: Beginning at a point located 497.90 feet South 89°08'18' East along the North line of said Section 10; and 213.89 feet South 0°51'42' West from a Brass Cap monument found marking the Northwest Quarter of said Section 10; and running thence South 63°36'30' East 18.83 feet; thence Southeasterly along the arc of a 180.00 foot radius curve to the left a distance of 78.20 feet (Central Angle equals 24°53'30' and Long Chord bears South 76°03'15' East 77.59 feet) to a point of tangency; thence South 88°30'00' East 375.53 feet; thence Southeasterly along the arc of a 3.50 foot radius curve to the right a distance of 5.50 feet (Central Angle equals 90°05'18' and Long Chord bears South 43°27'21' East 4.95 feet) to a point of tangency; thence South 1°35'18' West 5.77 feet to a point of curvature; thence Southwesterly along the arc of a 3.00 foot radius curve to the right a distance of 4.53 feet (Central Angle equals 86°31'23' and Long Chord bears South 44°50'59' West 4.11 feet) to a point of tangency; thence South 88°06'41' West 13.86 feet; thence South 2°11'34' East 194.55 feet; thence South 5°15'00' West 24.00 feet; thence South 13°00'00' West 35.00 feet; thence South 19°00'00' West 37.50 feet; thence South 25°30'00' West 42.00 feet; thence North 62°00'00' West 13.00 feet; thence South 27°15'00' West 91.00 feet; South 8°30'00' West 10.50 feet; thence; South 27°10'00' West 22.00 feet; thence South 55°49'31' East 9.93 feet; thence South 32°00'00' West 22.50 feet; thence South 44°00'00' West 22.00 feet; thence South 46°00'00' West 15.00 feet; thence Southwesterly along the arc of a 35.00 foot radius curve to the right a distance of 18.33 feet (Central Angle equals 30°00'00' and Long Chord bears South 61°00'00' West 18.12 feet) to a point of tangency; thence South 76°00'00' West 37.00 feet; thence Northwesterly along the arc of a 20.00 foot radius curve to the right a distance of 11.17 feet (Central Angle equals 32°00'00' and Long Chord bears North 88°00'00' West 11.03 feet) to a point of tangency; thence North 72°00'00' West 11.75 feet; thence Northwesterly along the arc of a 18.00 foot radius curve to the left a distance of 8.17 feet (Central Angle equals 26°00'00' and Long Chord bears North 85°00'00' West 8.10 feet) to a point of tangency; thence South 82°00'00' West 34.03 feet to a point on the Easterly line of land conveyed to the Utah Department of Transportation pursuant to Highway Project No. STP-0203(15)3; thence along the Easterly and Northerly lines of said conveyance the following seven courses: North 0°58'00' East 10.00 feet; North 6°56'20' West 29.47 feet along a radial line to a point on a curve located 75.00 feet right of Station 6+84.46 of the control line of said project; Southwesterly along the arc of a 575.00 foot radius curve to the right a distance of 110.71 feet (Central Angle equals 11°01'55' and Long Chord bears South 88°34'37' West 110.54 feet) to a point of tangency located 75.00 feet right of Station 8+09.61 of the control line of said project; North 85°54'25' West 203.29 feet to a point of curvature located 75.00 feet right of Station 10+12.90 of the control line of said project; Northwesterly along the arc of a 125.00 foot radius curve to the right a distance of 151.80 feet (Central Angle equals 69°34'51' and Long Chord bears North 51°07'00' West 142.64 feet) to a point of tangency located 75.00 feet right of Station 12+67.17 of the control line of said project; North 16°19'34' West 21.97 feet to a point of curvature located 75.00 feet right of Station 12+89.14 of the control line of said project; and Northwesterly along the arc of a 258.00 foot radius curve to the right a distance of 85.97 feet (Central Angle equals 19°05'31' and Long Chord bears North 6°46'49' West 85.57 feet) to a point on a curve located 75.00 feet right of Station 14+00.10 of the control line of said project; thence Northeasterly along the arc of a 55.00 foot radius curve to the left a distance of 53.74 feet (Center bears North 3°31'08' West, Central Angle equals 55°58'52' and Long Chord bears North 58°29'26' East 51.63 feet) to a point of tangency; thence North 30°30'00' East 308.15 feet; thence Northwesterly along the arc of a 25.00 foot radius curve to the right a distance of 37.48 feet (Central Angle equals 85°53'30' and Long Chord bears North 73°26'45' East 34.07 feet) to a point of tangency and to the point of beginning. Contains 288,609 sq. ft. Parcel 06-106-0032 ORDINANCE NO. 2026-20 AN ORDINANCE OF OGDEN CITY, UTAH, ADOPTING THE WILDCAT SQUARE COMMUNITY REINVESTMENT PROJECT AREA PLAN DATED NOVEMBER 17, 2026. The Ogden City Council hereby ordains: SECTION 1 Adoption of Project Area Plan. The Ogden City Redevelopment Agency (the 'Agency') approved the Project Area Plan dated November 17, 2026, and entitled the 'Wildcat Square Community Reinvestment Project Area Plan' (the 'Project Area Plan' or the 'Plan'). The City, after review of the Agency's approval, hereby adopts by Ordinance the Project Area Plan pursuant to Section 17C-5-109 of the Limited Purpose Local Government Entities - Community Reinvestment Agency Act ('the Act') as the Official Project Area Plan of the Wildcat Square Community Reinvestment Project Area. SECTION 2 Project Area Boundaries. The legal description of the boundaries of the Project Area covered by the Project Area Plan is as follows: A part of the Northwest Quarter of Section 10, Township 5 North, Range 1 West, Salt Lake Base and Meridian, U.S. Survey, in Ogden City, Weber County, Utah: Beginning at a point located 497.90 feet South 89°08'18' East along the North line of said Section 10; and 213.89 feet South 0°51'42' West from a Brass Cap monument found marking the Northwest Quarter of said Section 10; and running thence South 63°36'30' East 18.83 feet; thence Southeasterly along the arc of a 180.00 foot radius curve to the left a distance of 78.20 feet (Central Angle equals 24°53'30' and Long Chord bears South 76°03'15' East 77.59 feet) to a point of tangency; thence South 88°30'00' East 375.53 feet; thence Southeasterly along the arc of a 3.50 foot radius curve to the right a distance of 5.50 feet (Central Angle equals 90°05'18' and Long Chord bears South 43°27'21' East 4.95 feet) to a point of tangency; thence South 1°35'18' West 5.77 feet to a point of curvature; thence Southwesterly along the arc of a 3.00 foot radius curve to the right a distance of 4.53 feet (Central Angle equals 86°31'23' and Long Chord bears South 44°50'59' West 4.11 feet) to a point of tangency; thence South 88°06'41' West 13.86 feet; thence South 2°11'34' East 194.55 feet; thence South 5°15'00' West 24.00 feet; thence South 13°00'00' West 35.00 feet; thence South 19°00'00' West 37.50 feet; thence South 25°30'00' West 42.00 feet; thence North 62°00'00' West 13.00 feet; thence South 27°15'00' West 91.00 feet; South 8°30'00' West 10.50 feet; thence; South 27°10'00' West 22.00 feet; thence South 55°49'31' East 9.93 feet; thence South 32°00'00' West 22.50 feet; thence South 44°00'00' West 22.00 feet; thence South 46°00'00' West 15.00 feet; thence Southwesterly along the arc of a 35.00 foot radius curve to the right a distance of 18.33 feet (Central Angle equals 30°00'00' and Long Chord bears South 61°00'00' West 18.12 feet) to a point of tangency; thence South 76°00'00' West 37.00 feet; thence Northwesterly along the arc of a 20.00 foot radius curve to the right a distance of 11.17 feet (Central Angle equals 32°00'00' and Long Chord bears North 88°00'00' West 11.03 feet) to a point of tangency; thence North 72°00'00' West 11.75 feet; thence Northwesterly along the arc of a 18.00 foot radius curve to the left a distance of 8.17 feet (Central Angle equals 26°00'00' and Long Chord bears North 85°00'00' West 8.10 feet) to a point of tangency; thence South 82°00'00' West 34.03 feet to a point on the Easterly line of land conveyed to the Utah Department of Transportation pursuant to Highway Project No. STP-0203(15)3; thence along the Easterly and Northerly lines of said conveyance the following seven courses: North 0°58'00' East 10.00 feet; North 6°56'20' West 29.47 feet along a radial line to a point on a curve located 75.00 feet right of Station 6+84.46 of the control line of said project; Southwesterly along the arc of a 575.00 foot radius curve to the right a distance of 110.71 feet (Central Angle equals 11°01'55' and Long Chord bears South 88°34'37' West 110.54 feet) to a point of tangency located 75.00 feet right of Station 8+09.61 of the control line of said project; North 85°54'25' West 203.29 feet to a point of curvature located 75.00 feet right of Station 10+12.90 of the control line of said project; Northwesterly along the arc of a 125.00 foot radius curve to the right a distance of 151.80 feet (Central Angle equals 69°34'51' and Long Chord bears North 51°07'00' West 142.64 feet) to a point of tangency located 75.00 feet right of Station 12+67.17 of the control line of said project; North 16°19'34' West 21.97 feet to a point of curvature located 75.00 feet right of Station 12+89.14 of the control line of said project; and Northwesterly along the arc of a 258.00 foot radius curve to the right a distance of 85.97 feet (Central Angle equals 19°05'31' and Long Chord bears North 6°46'49' West 85.57 feet) to a point on a curve located 75.00 feet right of Station 14+00.10 of the control line of said project; thence Northeasterly along the arc of a 55.00 foot radius curve to the left a distance of 53.74 feet (Center bears North 3°31'08' West, Central Angle equals 55°58'52' and Long Chord bears North 58°29'26' East 51.63 feet) to a point of tangency; thence North 30°30'00' East 308.15 feet; thence Northwesterly along the arc of a 25.00 foot radius curve to the right a distance of 37.48 feet (Central Angle equals 85°53'30' and Long Chord bears North 73°26'45' East 34.07 feet) to a point of tangency and to the point of beginning. The Project Area contains approximately 288,609 square feet of private and public real property. SECTION 3 Purposes of Project Area Plan. The purposes and intent of the Ogden City Council with respect to the Project Area are to accomplish the following purposes by adoption of the Project Area Plan: 1. Promote the Project Area for development of Weber State University student housing that will enhance the economic health of the community through increase of the City's tax generation through an increase in the resident student population; 2. Promote the Project Area for development utilizing the privilege tax provisions of Section 59-4-101 of Utah State Code to generate new property tax revenue for a period of ninety-nine (99) taxation years. 3. Encourage development and expanded economic activity; 4. Promote functional utilities and other infrastructure to provide for expanded resident student housing activity on the campus of Weber State University; 5. Promote attractive and functional buildings, streetscapes, parking areas and landscaping; 6. Coordinate and promote improvement of the transportation system within the Project Area, including road improvements, access management and connections to adjacent areas; and 7. Provide for the use of tax increment by the Agency in accordance with the provisions of the Act. SECTION 4 Project Area Plan Incorporated by Reference. The Project Area Plan, together with supporting documents, is incorporated herein by this reference and made a part of this Ordinance. Copies of the Project Area Plan shall be filed and maintained in the office of the City Recorder and the Agency for public inspection. SECTION 5 Acquisition of Property. The use of eminent domain for the purposes of acquiring real property is not provided for in the Project Area Plan. The Agency may acquire property in the Project Area by negotiation, gift, devise, exchange, purchase, or other lawful methods. The Agency is au¬thorized to acquire any other interest in real property in the Project Area, including less than fee title interests, such as leasehold interests, easements, and rights of way, by and through negotiation, gift, devise, exchange, purchase or other lawful methods. SECTION 6 Tax Increment Financing. This Ordinance hereby specifically incorporates all of the provisions of the Act, including all future provisions that grant additional powers and authorizations to the Agency, as the Act is amended from time to time after the date hereof, that authorize or permit the Agency to receive tax increment from the Project Area and that authorize various uses of such tax increment by the Agency. It is the intent of this Ordinance that the Agency shall have the broadest authorization and permission for receipt of and use of tax increment as is authorized by law, whether by existing or amended provisions of law. SECTION 7 Effective Date. This Ordinance shall take effect immediately upon publication and recording. Signature page for Ordinance 2026-20 PASSED, ADOPTED AND ORDERED PUBLISHED by the Ogden City Council this 17th day of November 2026. _/s/ Dave Graf__________ Dave Graf, Council Vice Chair ATTEST: _/s/ Tracy Hansen____ CITY RECORDER TRANSMITTED TO THE MAYOR ON: 11/24/2026________ MAYOR'S ACTION: X Approved Vetoed _/s/ Benjamin K. Nadolski_____________ Benjamin K. Nadolski, Mayor ATTEST: /s/ Tracy Hansen CITY RECORDER POSTING DATE: 11/25/2026 EFFECTIVE DATE: 11/25/2026 APPROVED AS TO FORM: DTF 11/23/2026 Legal Date CERTIFICATE OF POSTING The undersigned, duly appointed Deputy City Recorder, does hereby certify that the above notice was posted in accordance with Utah State Code on this 11th day of December 2026. Jason Gould Deputy City Recorder",
+    "publicComment": "Public meetings may be held electronically in accordance with Utah Code Annotated 52-4-207 to allow Council members to participate via teleconference. The anchor location for the meeting shall be on the 3rd Floor of the Ogden Municipal Building, 2549 Washington Blvd., Ogden UT",
+    "status": "Past notice",
+    "agendaItems": [
+      {
+        "title": "Publishes adoption of Wildcat Square’s plan/budget for 6.626 acres on Weber State’s campus, under Ordinance 2026-20 adopted November 17. Ordinance text lists November 25 as effective, while this notice was posted December 11; publication dates require reconciliation.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130517.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
+  },
+  {
+    "id": "1130671",
+    "title": "Department of Environmental Quality — DIVISION OF WATER QUALITY UTAH DEPARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO MODIFY A UPDES PERMIT - City of Tremonton",
+    "body": "Division of Water Quality",
+    "area": "Box Elder County",
+    "date": "2026-12-11",
+    "time": "03:45 PM MT",
+    "location": "195 N 1950 W Floor 3 Salt Lake City, UT 84116 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130671.html",
+    "packet": "https://www.utah.gov/pmn/files/1532447.pdf",
+    "contact": "ercanton@utah.gov",
+    "phone": "(801)536-4342",
+    "description": "Proposes increasing Tremonton wastewater permit flow from 2 to 3 million gallons daily, discharging to the Malad River, with a Level II antidegradation review. The comment paragraph says January 11, 2026, an inconsistent past date requiring agency confirmation.",
+    "sourceAgenda": "PURPOSE OF PUBLIC NOTICE The purpose of this public notice is to declare the Director of the Division of Water Quality's intention to modify a Utah Pollutant Discharge Elimination System (UPDES) Permit under the authority of the Utah Water Quality Act, Utah Code § 19-5-106(2)(g). The draft Permit and the Fact Sheet (collectively, the draft Permit documents) are available for review and comment. PERMIT INFORMATION PERMITTEE NAME: City of Tremonton FACILITY NAME: Tremonton Wastewater Treatment Plant MAILING ADDRESS: 102 South Tremonton Street Tremonton, Utah 84337 TELEPHONE NUMBER: (435) 257-2674 FACILITY LOCATION: 300 East 1200 South Tremonton, Utah UPDES PERMIT NO.: UT0020303, UTL020303 PERMITTED OUTFALLS: 001 OUTFALL LOCATION: Latitude 40' 41' 55' and Longitude ll2' 19' 42.38' RECEIVING WATER: Malad River BACKGROUND The Tremonton Wastewater Treatment Plant (TWWTP) has a design flow rate of 2.0 million gallons per day (MGD) and currently serves the City of Tremonton in Box Elder County, Utah. Outfall 001 discharges into the Malad River and is located on site at latitude 40' 41' 55' and longitude ll2' 19' 42.38'. The permit also includes Biosolids. The permit modification is to increase the flow to 3 MGD. A Level II Antidegradation Review is also attached to this public notice package. See draft Permit documents for more information. PUBLIC COMMENTS Pursuant to Utah Admin. Code R317-8-6(6.6), any interested person may submit written comments on the draft permit documents and may request a public hearing if no hearing has already been scheduled. A request for a public hearing shall be in writing and shall state the nature of the issues proposed to be raised in the hearing. All comments will be considered in making the final decision and shall be answered as provided in Utah Admin. Code R317-8-6(6.12). Commenters have an affirmative obligation to raise all reasonably ascertainable issues and submit all reasonably available arguments and factual grounds supporting their position, including all supporting material. Supporting material must be included in full and may not be incorporated by reference, unless the material is already part of the administrative record. Public comments are invited any time prior to the deadline of the close of business on January 11th, 2026. Written public comments can be submitted to: Dan Griffin, UPDES Individual Permits Section, Utah Division of Water Quality, PO Box 144870, Salt Lake City, Utah 84114-4870 or by email at: dgriffin@utah.gov. After considering public comments, the Director of the Division of Water Quality will issue a final Permit decision. The draft Permit documents are available for public review under 'Public Participation' at www.waterquality.utah.gov/. Additionally, if internet access is not available, a copy may be obtained by calling Daniel Griffin at 385-515-3356.",
+    "publicComment": "NA",
+    "status": "Past notice",
+    "agendaItems": [
+      {
+        "title": "Proposes increasing Tremonton wastewater permit flow from 2 to 3 million gallons daily, discharging to the Malad River, with a Level II antidegradation review. The comment paragraph says January 11, 2026, an inconsistent past date requiring agency confirmation.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130671.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
+  },
+  {
+    "id": "1130675",
+    "title": "Weber County — Weber County Commission Meeting",
+    "body": "Weber County Commission",
+    "area": "Weber County",
+    "date": "2026-12-15",
+    "time": "10:00 AM MT",
+    "location": "2380 Washington Blvd. Chambers Ogden, UT 84401 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+    "contact": "shalacy@co.weber.ut.us",
+    "phone": "8013998406",
+    "description": "Hearings and possible action on West Creek’s 29.66 acres, Westbridge’s 129.58-acre Price/Moon and 287.05-acre McFarland rezones, and Summit Pass/Spring Park road vacations. Also considers 2027 budget adoption, 2026 budget amendments, $23,748.18 purchase orders and $1,238,766.93 warrants, DOJ prosecutor funding and other contracts.",
+    "sourceAgenda": "PUBLIC NOTICE is hereby given that the Board of Commissioners of Weber County, Utah will hold a regular commission meeting in the Commission Chambers at 2380 Washington Blvd., Ogden, Utah, on Tuesday, December 15, 2026, commencing at 10:00 a.m. The agenda for the meeting consists of the following: A. Welcome- Commissioner Froerer B. Pledge of Allegiance- C. Invocation/Moment of Silence- Commissioner Bolos D. Commissioner Comments- E. Agenda Related Public Comments- (Comments will be taken for items listed on the agenda-please limit comments to 3 minutes- F. Consent Items 1. Request for approval of purchase orders in the amount of $23,748.18. 2. Request for approval of warrants #110043-110109, #499416-499510 and #581 in the amount of $1,238,766.93. 3. Summary of warrants and purchase orders. 4. Request for approval of the minutes for the meeting held on December 8, 2026. 5. Request from the Attorney's Office for approval to surplus office equipment. 6. Request from the Clerk/Auditor's Office for approval of the Data Privacy Program Policy. 7 Request for approval to grant a Public Utility Easement on the parcel of property that the Taylor Landing Lift Station is on. 8. Request for approval of engagement letter with Jefferson Solutions, Inc. for GASB 75 actuarial valuation of other post-employment benefits. 9. Request for approval of second amendment to the parking lot agreement by and between Weber County and Ogden City. 10. Request for approval of written authorization and request for reimbursement from Utah Department of Environmental Quality, Department of Environment Quality, Division of Water Quality, Water Quality Board, for the Ogden Valley Study Grant. 11. Request for approval of a contract by and between Weber County and Hop Dox allowing them to erecord through Hop Dox to Weber County. 12. Request for approval of an Interlocal Agreement by and between Weber County and Harrisville City for animal control services. 13. Request for approval of a contract by and between Weber County and Rocky Mountain Barrel Racing Association to hold the Spring Arena Brawl at the Golden Spike Event Center. 14. Request for approval of a contract by and between Weber County and Wasatch Front Jr. High School Rodeo Club for their 2027 Rodeo to be held at the Golden Spike Event Center. 15. Request for approval of a contract by and between Weber County and Utah Division of Wildlife Resources to host the Utah NASP State Tournament event at the Golden Spike Event Center. 16. Request for approval of a contract by and between Weber County and American Chariot Racing Association to hold the 2027 World Chariot Races at the Golden Spike Event Center. 17. Request for approval of a contract by and between Weber County and American Chariot Racing Association to hold the ACR Regular Season at the Golden Spike Event Center. 18. Request for approval of a contract by and between Weber County and Broken Heart Rodeo Company, LLC to host the Bull Wars Event at the Golden Spike Event Center. 19. Request for approval of Deputy Sheriff Basic Training Reimbursement Agreements by and between Weber County and the following: Emanuel Setalla Elijah Seegrist G. Action Items 1. Request for approval of a resolution of the County Commissioners of Weber County appointing trustees to the board of the Little Mountain Service Area. Presenter: Stacy Skeen 2. Request for approval of a resolution of the County Commissioners of Weber County ratifying the appointment of an acting Health Officer for the Weber-Morgan Health Department. Presenter: Brian Cowan 3. Request for approval of a resolution of the County Commissioners of Weber County appointing a member to the Weber-Morgan Health Department. Presenter: Brian Cowan 4. Resolution appointing a member to the Justice Court Nominating Commission for the judicial vacancy in the Roy/Weber Justice Court. Presenter: Chris Crockett 5. Request for approval of a resolution of the County Commissioners of Weber County establishing the Weber County Animal Services Advisory Board. Presenter: Siri Main 6. Request for approval of the first reading of an ordinance of the County Commissioners of Weber County amending fee ordinance related to Animal Services. Presenter: Siri Main 7. Request for approval of a lease agreement by and between Weber County and Stryker Services for Paramedic Equipment. Presenter: Lisa Gosline 8. Request for approval of a contract by and between Weber County and Upstage Crew Services for event services provided to Weber County Culture, Parks & Recreation. Presenter: Kassi Bybee 9. Request to approve/ratify a cooperative agreement between the U.S. Department of Justice and Weber County funding County prosecutors to assist with federal criminal prosecutions. Presenter: Chris Crockett 10. Request for approval of a resolution adopting the Operating and Capital Budgets of Weber County for Calendar Year 2027. Presenter: Steffani Ebert H. Public Hearings 1. Request for a motion to adjourn public meeting and convene public hearings. 2. Public hearing to discuss amendments to the operating and capital budget of Weber County for the 2026 calendar year. Presenter: Brett Baltazar 3. Public Comments (Please limit your comments to 3 minutes)- 4. Public hearing for an ordinance and development agreement to rezone 29.66 acres from A-2 to R1-15. The proposal is located at approximately 6200 West 900 South, ZMA 2026-11. Presenter: Felix Lleverino 5. Public Comments (Please limit your comments to 3 minutes)- 6. Public hearing regarding an ordinance rezoning approximately 129.58 acres (Price/Moon Property) west of 7500 West from A-2 and A-3 to R3-A with the Master Planned Development Overlay Zone (MPDOZ), and inclusion in the Westbridge Meadows Master Planned Community under the amended and restated development agreement. Presenter: Charlie Ewert 7. Public Comments (Please limit your comments to 3 minutes)- 8. Public hearing regarding an ordinance rezoning approximately 287.05 acres (McFarland Property) from A-2 to R3-A and O-1 with the Master Planned Development Overlay Zone (MPDOZ), and an amended and restated Westbridge Meadows Master Development Agreement. Presenter: Charlie Ewert 9. Public Comments (Please limit your comments to 3 minutes)- 10. Public hearing for discussion and/or action on a proposal to vacate Summit Pass and Spring Park Roads, located at approximately 6900 Summit Pass Rd, and 8440 Spring Park Rd, Eden, UT, 84310. Presenter: Tammy Aydelotte 11. Public Comments (Please limit comments to 3 minutes)- 12. Request for a motion to adjourn public hearings and reconvene public meeting. 13. Action on Public Hearings- H2- Request for approval of amendments to the operating and capital budget of Weber County for the 2026 calendar year. H4- Request for approval of an ordinance and development agreement to rezone 29.66 acres from A-2 to R1-15. The proposal is located at approximately 6200 West 900 South, ZMA 2026-11. H6- Request for approval of an ordinance rezoning approximately 129.58 acres (Price/Moon Property) west of 7500 West from A-2 and A-3 to R3-A with the Master Planned Development Overlay Zone (MPDOZ), and inclusion in the Westbridge Meadows Master Planned Community under the amended and restated development agreement. H8- Request for approval of an ordinance rezoning approximately 287.05 acres (McFarland Property) from A-2 to R3-A and O-1 with the Master Planned Development Overlay Zone (MPDOZ), and an amended and restated Westbridge Meadows Master Development Agreement. H10- Request for discussion and/or action on a proposal to vacate Summit Pass and Spring Park Roads, located at approximately 6900 Summit Pass Rd, and 8440 Spring Park Rd, Eden, UT, 84310. I. Adjourn- CERTIFICATE OF POSTING The undersigned duly appointed Executive Coordinator in the County Commission Office does hereby certify that the above notice and agenda were posted as required by law, this 11th day of December 2026. Shelly Halacy In compliance with the Americans with Disabilities Act, persons needing auxiliary services for these meetings should call the Weber County Commission Office at 801-399-8405 at least 24 hours prior to the meeting.",
+    "publicComment": "N/A",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Purchase orders $23,748.18 and warrants $1,238,766.93",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Data Privacy Program Policy",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Taylor Landing Lift Station public utility easement",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "GASB 75 actuarial engagement — Jefferson Solutions",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Ogden parking agreement amendment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Ogden Valley Study Grant reimbursement",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Hop Dox recording contract",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Harrisville animal control agreement",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Golden Spike event contracts — barrel racing, rodeo, archery and chariot racing",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Deputy training reimbursement — Emanuel Setalla and Elijah Seegrist",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Little Mountain trustees / health officer and board / justice-court appointments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Animal Services Advisory Board and fee ordinance",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Stryker paramedic equipment lease",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Upstage event services",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "DOJ cooperative prosecutor funding",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "2027 operating/capital budget adoption",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "2026 budget amendments hearing",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "West Creek rezone — 29.66 acres",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/weber-december-14-15-sequence.md"
+      },
+      {
+        "title": "Westbridge Price/Moon rezone — 129.58 acres",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/weber-december-14-15-sequence.md"
+      },
+      {
+        "title": "Westbridge McFarland rezone — 287.05 acres",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/weber-december-14-15-sequence.md"
+      },
+      {
+        "title": "Summit Pass / Spring Park road vacations",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130675.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval.",
+    "related": [
+      {
+        "title": "Westbridge Meadows: About 417 More Acres Up for a Hearing",
+        "url": "https://weber-county-hive.github.io/Transparency/westbridge-meadows.html"
+      },
+      {
+        "title": "Westbridge Meadows, in Plain Words",
+        "url": "https://weber-county-hive.github.io/Transparency/westbridge-meadows-plain.html"
+      },
+      {
+        "title": "Powder Mountain’s Rewritten Agreement",
+        "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html"
+      },
+      {
+        "title": "Powder Mountain’s New Deal, in Plain Words",
+        "url": "https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement-plain.html"
+      },
+      {
+        "title": "Developments in Weber County — includes JDC Ranch",
+        "url": "https://weber-county-hive.github.io/developments/"
+      },
+      {
+        "title": "Lomond View — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#lomond-view"
+      },
+      {
+        "title": "JDC Ranch — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#jdc-ranch"
+      },
+      {
+        "title": "West Creek — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#west-creek"
+      },
+      {
+        "title": "Cameron Pointe — preliminary case brief",
+        "url": "https://webercountyhive-coder.github.io/utah-public-meetings/western-weber-developments.html#cameron-pointe"
+      }
+    ]
+  },
+  {
+    "id": "1130539",
+    "title": "Ogden — Meeting Agenda",
+    "body": "Planning Commission",
+    "area": "Weber County",
+    "date": "2026-12-16",
+    "time": "05:30 PM MT",
+    "location": "2549 Washington Blvd 3rd Floor Ogden, UT 84401 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130539.html",
+    "packet": "https://www.utah.gov/pmn/files/1532175.pdf",
+    "contact": "recorders@ogdencity.com",
+    "phone": "(801)629-8150",
+    "description": "Work session includes a Wasatch Front Regional Council presentation on programs/resources and potential Plan Ogden and Zone Ogden changes.",
+    "sourceAgenda": "Planning Commission Work Session Agenda December 16, 2026 - 5:30p.m. Room 310, Third Floor 2549 Washington Boulevard, Ogden, Utah 84401 The meeting will also be held electronically: https://us02web.zoom.us/j/88441486504 1-346-248-7799, Meeting ID: 884 4148 6504 Password 685679 1. WFRC Presentation on programs and resources 2. Potential Plan Ogden and Zone Ogden changes In compliance with the Americans with Disabilities Act, persons needing auxiliary communicative aids and services for this meeting should contact the Management Services Department at 801-629-8701 (TTY/TDD: 711 or 888-735-5906) or by email: accessibility@ogdencity.com at least 48 hours in advance of the meeting. CERTIFICATE OF POSTING The undersigned, duly appointed City Recorder, does hereby certify that the above notice and/or agenda was posted in accordance with Utah State Code on this 11th day of December 2026. Tracy Hansen, MMC/CRA, Ogden City Recorder",
+    "publicComment": "NA",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "WFRC programs/resources",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130539.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Potential Plan Ogden / Zone Ogden changes",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130539.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
+  },
+  {
+    "id": "1130569",
+    "title": "Huntsville — Huntsville Town Annual Meeting Schedule 2027",
+    "body": "Planning Commission",
+    "area": "Weber County",
+    "date": "2027-01-07",
+    "time": "12:00 PM MT",
+    "location": "7474 East 200 South Huntsville, UT 84317 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130569.html",
+    "contact": "nwolthuis@huntsvilletown.com",
+    "description": "Publishes Huntsville’s 2027 council and planning schedules: council begins January 7 and planning January 28, at 6 p.m. January 1 is a portal placeholder, not an advertised substantive meeting.",
+    "sourceAgenda": "Huntsville Town T own Council & Planning Commission Monthly Meetings 2027 In accordance with Utah Code Section 52-4-202(2), notice is hereby given of the 2027 Meeting Schedule for Huntsville Town. The Town Council will meet on January 7th, 2027 at 6:00 p.m., and will subsequently meet the first and third Thursday of each month thereafter at 6:00 pm. The Planning Commission will meet on January 28th, at 6:00 p.m. and will subsequently meet the fourth Thursday of each month (unless stated otherwise) thereafter at 6:0pm. Work sessions, special meetings, or emergency meetings may be held as needed in accordance with state law. A notice and agenda for each meeting will be posted prior to a meeting in accordance with state law. Some meetings may be cancelled or rescheduled. Meetings will be held at the Huntsville Town Hall, 7474 E 200 S, Huntsville UT, 84317. Zoom link available at Huntsvilleutah.gov, as applicable. For special accommodation contact the Town office at least 24 hours before any meeting. For questions, contact the Town Office at 801-745-3420. Published December 11th, 2026. Town Council January 7th and 21st February 4th and 18th March 4th and 18th April 1st and 15th May 6th and 20th June 3rd and 17th July 15th August 5th and 19th September 2nd and 16th October 7th and 21st November 4th and 18th December 2nd Planning Commission January 28th February 25th March 25th April 22nd May 27th June 24h July 22nd August 26th September 23rd October 28th November 11th December 9th CERTIFICATE OF PASSAGE AND PUBLICATION OR POSTING According to the provision of U.C.A. §10-3-713, 1953 as amended, I, the municipal clerk/recorder of Huntsville Town, hereby certify that foregoing agenda was duly published, or posted the following: Dated this 11th day of December 2026 ____________________________ Shannon Smith, Clerk Town Hall Post Office huntsvilleutah.gov pmn.utah.gov",
+    "publicComment": "NA",
+    "status": "Schedule notice",
+    "agendaItems": [
+      {
+        "title": "Publishes Huntsville’s 2027 council and planning schedules: council begins January 7 and planning January 28, at 6 p.m. January 1 is a portal placeholder, not an advertised substantive meeting.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130569.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval.",
+    "additionalNotices": [
+      {
+        "id": "1130571",
+        "url": "https://www.utah.gov/pmn/sitemap/notice/1130571.html"
+      }
+    ]
+  },
+  {
+    "id": "1130505",
+    "title": "Farr West — City Council Meeting",
+    "body": "City Council",
+    "area": "Weber County",
+    "date": "2026-12-17",
+    "time": "06:30 PM MT",
+    "location": "1896 N 1800 W Farr West, UT 84404 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+    "packet": "https://www.utah.gov/pmn/files/1532075.pdf",
+    "contact": "notapplicable@noemailprovided.gov",
+    "phone": "NULL",
+    "description": "Considers Knight and Chugg rezones, Golden Land Management’s Park Plaza Court subdivision/site plan, Woodsonia retail, Weber Fire’s training building and Ordinance 2026-18 site standards. Also considers a Marriott-Slaterville decant-facility agreement and replacing three fleet vehicles.",
+    "sourceAgenda": "Notice is hereby given that the City Council of Farr West City will hold their regular meeting at 6:30 p.m. on Thursday, December 17, 2026 at the Farr West City Hall, 1896 North 1800 West, Farr West Call to Order - Mayor David Bolos 1. Opening Ceremony a. Opening Prayer b. Pledge of Allegiance 2. Comments/Reports a. Public Comments (3 minutes) b. Report from the Planning Commission 3. Consent Items a. Assignments and directions for Planning Commission b. Consider approval of minutes dated November 19, 2026 c. Consider approval of bills dated December 16, 2026 4. Business Items a. Consideration of business licenses - Alpha Tech Research Corporation Dip Pools LLC - Kevin Linsley b. Consideration of the request of a re-zone of the Dee and Joyce Knight property located at 2463 West 1900 North, parcel number 15-001-0060, from the A-1 zone to the R-1-15 zone c. Consideration of the request of a re-zone of the northern portions of the David and Jason Chugg properties located at approximately 1700 West Farr West Drive, parcel numbers 19-492-0001 and 19-414-0001, from the R-1-15 zone to the M-1 Manufacturing zone d. Consideration of the Park Plaza Court Mixed-Use Subdivision located at approximately 2575 West 4000 North - Golden Land Management e. Consideration of the Park Plaza Court Commercial Site Plan located at approximately 2575 West 4000 North - Golden Land Management f. Consideration of the Woodsonia Midbox Retail building site plan located at 2738 North 1900 West g. Consideration of the Weber Fire District Training Building Site Plan located at 2023 West 1300 North h. Consideration of Ordinance No. 2026-18, approving amendments to the Site Development standards, as recommended by the City Building Official i. Consideration of Interlocal Agreement with Marriott-Slaterville City for use of Farr West City decant facility j. Consideration and approval of the disposal of three City fleet vehicles and the purchase of three replacement vehicles 5. Mayor/Council Remarks a. Assignment Follow-up (3 minutes) 6. Adjournment",
+    "publicComment": "NA",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Business licenses — Alpha Tech Research / Dip Pools",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Knight rezone",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Chugg manufacturing rezone",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Park Plaza Court subdivision",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Park Plaza Court commercial site plan",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Woodsonia retail site plan",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Weber Fire training building",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Ordinance 2026-18 site standards",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Marriott-Slaterville decant facility agreement",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Three fleet vehicle replacements",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130505.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
+  },
+  {
+    "id": "1130677",
+    "title": "South Ogden — December 15, 2026 City Council Work Session and Meeting",
+    "body": "City Council",
+    "area": "Weber County",
+    "date": "2026-12-15",
+    "time": "05:00 PM MT",
+    "location": "3950 Adams Ave. South Ogden, UT 84403 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130677.html",
+    "packet": "https://www.utah.gov/pmn/files/1532467.pdf",
+    "contact": "dbendinelli@southogdencity.gov",
+    "phone": "8016222707",
+    "description": "Considers Gerber Construction’s Burch Creek water-tank repair agreement and Weber County funding for the 40th Street/Madison signal. Discusses form-based code, police vehicle equipment and RAMP grants; work session includes CJ Hernandez, Katy Hall and Rosemary Lesser on the 2027 legislative session.",
+    "sourceAgenda": "NOTICE AND AGENDA SOUTH OGDEN CITY COUNCIL WORK SESSION TUESDAY, DECEMBER 15, 2026- 5PM Notice is hereby given that the South Ogden City Council will hold their regularly scheduled work session at 5 pm Tuesday, December 15, 2026. The meeting will be located at City Hall, 3950 Adams Ave., South Ogden, Utah, 84403, in the EOC. The meeting is open to the public; anyone interested is welcome to attend. No action will be taken on any items discussed during the pre-council work session. Discussion of agenda items is for clarification only. Some members of the council may be attending the meeting electronically. WORK SESSION AGENDA I. CALL TO ORDER - Mayor Russell Porter II. DISCUSSION ITEMS A. Introduction and Comments from State Legislators - Senator CJ Hernandez, Representatives Katy Hall and Rosemary Lesser B. Report on South Ogden - City Manager Dixon C. 2027 Legislative Session Discussion VI. ADJOURN NOTICE AND AGENDA SOUTH OGDEN CITY COUNCIL MEETING TUESDAY DECEMBER 15, 2026- 6 PM Notice is hereby given that the South Ogden City Council will hold their regularly scheduled council meeting at 6 pm Tuesday, December 15, 2026. The meeting will be located at City Hall, 3950 Adams Ave., South Ogden, Utah, 84403, in the city council chambers. The meeting is open to the public; anyone interested is welcome to attend. Some members of the council may be attending the meeting electronically. The meeting will also be streamed live via www.youtube.com/@southogdencity. CITY COUNCIL MEETING AGENDA I. OPENING CEREMONY A. Call to Order - Mayor Russell Porter B. Prayer/Moment of Silence C. Pledge of Allegiance - Council Member Smyth II. RECOGNITION OF EMPLOYEES III. PRESENTATION A. South Ogden Fire Department Pinning Ceremony - Andrew Chertudi IV. PUBLIC COMMENTS - This is an opportunity to address the mayor and council with any concerns, suggestions, or praise regarding any item that is NOT on the agenda. No action can or will be taken at this meeting on comments made. Please limit your comments to three minutes. V. RESPONSE TO PUBLIC COMMENT VI. CONSENT AGENDA A. Approval of December 1, 2026 Council Minutes VII. DISCUSSION / ACTION ITEMS A. Consideration of Resolution 26-30 - Burch Creek Water Tank Repair Agreement with Gerber Construction Inc. B. Consideration of Resolution 26-31- Local Transportation funding agreement with Weber County for 40th Street and Madison Avenue Signal Project VIII. DISCUSSION ITEMS A. Update on City Center Form Based Code Progress B. FY 2027 South Ogden Police Department Vehicle Equipment Additions C. Parks and Recreation 2027 Weber County RAMP Grant Applications IX. RECESS INTO SOUTH OGDEN CITY ARTS COUNCIL MEETING See separate agenda X. RECONVENE SOUTH OGDEN CITY COUNCIL MEETING XI. REPORTS/DIRECTION TO CITY MANAGER A. City Council Members B. City Manager C. Mayor XII. ADJOURN",
+    "publicComment": "NA",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "2027 legislative session discussion",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130677.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Burch Creek water-tank repair — Gerber Construction",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130677.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "40th Street / Madison signal funding",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130677.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "City Center form-based code",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130677.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Police vehicle equipment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130677.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "2027 RAMP applications",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130677.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
+  },
+  {
+    "id": "1130717",
+    "title": "Riverdale — City Council Meeting 12/15/2026",
+    "body": "City Council",
+    "area": "Weber County",
+    "date": "2026-12-15",
+    "time": "06:00 PM MT",
+    "location": "4600 S Weber River Drive Riverdale, UT 84405 Show in Apple Maps Show in Google Maps",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+    "packet": "https://www.utah.gov/pmn/files/1532533.pdf",
+    "contact": "mmarigoni@riverdalecity.com",
+    "phone": "(801)436-1232",
+    "description": "Considers Riverdale’s master Fire/EMS transition agreement, Station 41 lease, apparatus/equipment transfer and tax-commission letter involving Weber Fire District. Also considers Freeway Park Drive transportation funding and the 2027 meeting schedule.",
+    "sourceAgenda": "RIVERDALE CITY COUNCIL AGENDA CIVIC CENTER - 4600 S. WEBER RIVER DR. TUESDAY - DECEMBER 15, 2026 6:00 p.m. - Council Meeting (Council Chambers) A. Welcome & Roll Call B. Pledge of Allegiance - Anne Hansen C. Invocation - TBA, by invitation D. Public Comment (This is an opportunity to address the City Council regarding your concerns or ideas. No action will be taken during public comment. Please try to limit your comments to three minutes.) E. Presentations and Reports 1. Mayor's Report 2. City Administration Report a. Department Reports November b. December Anniversaries Employee Recognition c. Staffing Authorization Plans d. Community Development Report F. Consent Items 1. Consideration to approve meeting minutes from November 4, 2026 City Council Meeting 2. Consideration to approve 2027 City Council meeting schedule G. Action Items 1. Consideration of Resolution 2026-41 approving a Local Transportation Funding Agreement for the Freeway Park Drive project Presenter: 2. Consideration to enter into a closed session pursuant to Utah code 52-4-205 (a) discussion of the character, professional competence of an individual (Roll call vote) 3. Discussion regarding Weber Fire annexation: Property tax, annexation status, employee transitions and benefits, property, records and documents, terms of annexation. Presenter: Steve Brooks 4. Consideration of Resolution 2026-42 approving a Master Annexation and Fire/EMS Transition Agreement between Riverdale City and Weber Fire District Presenter: Steve Brooks 5. Consideration of Resolution 2026-43 approving a Fire Station 41 Lease and Use Agreement between Riverdale City and Weber Fire District Presenter: Steve Brooks 6. Consideration of Resolution 2026-44 approving an Apparatus and Equipment Transfer Agreement between Riverdale City and Weber Fire District Presenter: Steve Brooks 7. Consideration of Resolution 2026-45 authorizing administration to sign tax commission letter Presenter: Steve Brooks H. Upcoming Events - Christmas - December 26th (offices closed December 24th and 25th) I. Comments 1. City Council 2. City Staff 3. Mayor J. Adjournment In compliance with the Americans with Disabilities Act, persons in need of special accommodation should contact the City Offices (801) 394-5541 at least 48 hours in advance of the meeting. Certificate of Posting The undersigned, duly appointed City Recorder, does hereby certify that the above notice and agenda was posted within the Riverdale City limits on this 11th day of December, 2026 at the following locations: 1) Riverdale City Hall Noticing Board 2) the City website at http://www.riverdaleutah.gov/ 3) the Public Notice Website: http://www.utah.gov/pmn/index.html. Michelle Marigoni Riverdale City Recorder **The City Council meeting on December 15th, 2026 is viewable electronically and may be accessed by clicking on the link below. The regular City Council Chambers will be available for in-person participation. The agenda for the meeting is also attached above. ** https://www.youtube.com/channel/UCegcYe-pIXSRZGd5llencvA/videos?view_as=subscriber",
+    "publicComment": "**The City Council meeting is viewable electronically and may be accessed by clicking on the link below. The regular City Council Chambers will be available for in-person participation. The Agenda for the meeting is also attached above. *",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Freeway Park Drive funding",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Weber Fire annexation — taxes/employees/property/records",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Master Fire/EMS transition agreement",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Station 41 lease/use agreement",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Apparatus/equipment transfer",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "Tax Commission letter",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      },
+      {
+        "title": "2027 schedule",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130717.html",
+        "reviewStatus": "Preliminary — underlying evidence and outcome not fully verified"
+      }
+    ],
+    "verifiedOn": "2026-12-12",
+    "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
   }
 ]
