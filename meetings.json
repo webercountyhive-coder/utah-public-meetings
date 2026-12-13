@@ -2384,7 +2384,7 @@
     "time": "08:30 AM MT",
     "location": "110 Senate Building N/A, UT Show in Apple Maps Show in Google Maps",
     "notice": "https://www.utah.gov/pmn/sitemap/notice/1130187.html",
-    "description": "Federalism Commission meeting in Room 110 Senate Building; substantive agenda is TBA.",
+    "description": "Draft public-land planning/management legislation and draft law-enforcement protocols; no bill number established.",
     "sourceAgenda": "TBA",
     "contact": "frose@le.utah.gov",
     "phone": "(801)538-1032",
@@ -2392,13 +2392,29 @@
     "status": "Scheduled",
     "agendaItems": [
       {
-        "title": "Substantive agenda TBA — retrieve date-specific agenda",
-        "source": "https://www.utah.gov/pmn/sitemap/notice/1130187.html",
-        "reviewStatus": "Agenda verified; substantive evidence, costs, safeguards, outcomes and story/bill applicability pending"
+        "title": "Landscape Scale Duty of Care Amendments — draft public-land legislation",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004340.pdf"
+      },
+      {
+        "title": "Draft law-enforcement protocols — comments and discussion",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004340.pdf"
       }
     ],
-    "verifiedOn": "2026-12-11",
-    "researchNote": "Preliminary intake; not fully reviewed. Questions, packet review, exact story/bill applicability, outcome and graphics/social readiness remain open."
+    "verifiedOn": "2026-12-13",
+    "researchNote": "Preliminary intake; not fully reviewed. Questions, packet review, exact story/bill applicability, outcome and graphics/social readiness remain open.",
+    "agendaHistory": [
+      {
+        "checked": "2026-12-11",
+        "items": [
+          {
+            "title": "Substantive agenda TBA — retrieve date-specific agenda",
+            "source": "https://www.utah.gov/pmn/sitemap/notice/1130187.html",
+            "reviewStatus": "Agenda verified; substantive evidence, costs, safeguards, outcomes and story/bill applicability pending"
+          }
+        ]
+      }
+    ],
+    "packet": "https://le.utah.gov/interim/2026/pdf/00004340.pdf"
   },
   {
     "id": "1130099",
@@ -3206,5 +3222,165 @@
     ],
     "verifiedOn": "2026-12-12",
     "researchNote": "Open: packet/previous votes, costs/beneficiaries, risk allocation, alternatives, enforceable safeguards, outcomes, neutral questions, exact story/bill applicability and graphics/social approval."
+  },
+  {
+    "id": "1130731",
+    "title": "NOTICE OF OGDEN VALLEY COUNCIL MEETING - December 15, 2026, 6pm",
+    "body": "Ogden Valley City Council",
+    "area": "Weber County",
+    "date": "2026-12-15",
+    "time": "6:00 PM MT",
+    "location": "Huntsville Town Hall, 7474 E 200 S, Huntsville",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+    "description": "Considers RMH-to-CVR-1 rezone ZMA-26-003, intent to create an Ogden Valley consolidated special service district, and privacy/records, appeals and GRAMA policies. Also considers naming procedures, enforcement authority, a city administrator, office hours and a Tacoma lease.",
+    "status": "Scheduled",
+    "publicComment": "At mayor’s discretion, normally two minutes; Teams access in notice.",
+    "online": "https://teams.microsoft.com/meet/220671896219690?p=NRZcFiJ9yWL8xFEf4R",
+    "contact": "khoogland@ogdenvalley.gov",
+    "phone": "801-348-0026",
+    "agendaItems": [
+      {
+        "title": "Monthly financial report",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "RMH to CVR-1 rezone ZMA-26-003",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Resolution 2026-65 — intent to create consolidated special service district",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Resolution 2026-70 — privacy/cybersecurity/retention",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Resolution 2026-71 — appeals procedure",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Resolution 2026-72 — GRAMA policy",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Resolution 2026-73 — city naming process",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Resolution 2026-74 — public-works enforcement official",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "City administrator appointment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "2027 hours/holidays",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Tacoma lease",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130731.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      }
+    ],
+    "verifiedOn": "2026-12-13",
+    "researchNote": "Open: ordinance/resolution texts, applicant and acreage, district boundaries/service/funding model, capital costs, alternatives, neutral questions, exact story/bill applicability, outcomes and graphics/social approval."
+  },
+  {
+    "id": "1130729",
+    "title": "NOTICE OF OGDEN VALLEY COUNCIL WORK SESSION MEETING - December 14, 2026, 2pm",
+    "body": "Ogden Valley City Council",
+    "area": "Weber County",
+    "date": "2026-12-14",
+    "time": "2:00 PM MT",
+    "location": "Huntsville Town Hall, 7474 E 200 S, Huntsville",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+    "description": "Work session covers the capital facilities plan with engineer Nate Smith, privacy/records policy, city naming procedures, administrator appointment and public-works enforcement authority. Also discusses office hours, a Tacoma lease and vehicle idling.",
+    "status": "Scheduled",
+    "publicComment": "At mayor’s discretion, normally two minutes; Teams access in notice.",
+    "online": "https://teams.microsoft.com/meet/227430650421952?p=4KRZ74tEPSsHKJj7gz",
+    "contact": "khoogland@ogdenvalley.gov",
+    "phone": "801-348-0026",
+    "agendaItems": [
+      {
+        "title": "Capital Facilities Plan — Nate Smith",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "2027 hours/holidays",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Privacy/cybersecurity/retention policy",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "City naming process",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Administrator appointment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Public-works enforcement official",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Planning update",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Tacoma lease",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      },
+      {
+        "title": "Vehicle idling",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130729.html",
+        "reviewStatus": "Agenda verified; underlying records/costs/safeguards/outcomes not fully reviewed",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/ogden-valley-december-14-15.md"
+      }
+    ],
+    "verifiedOn": "2026-12-13",
+    "researchNote": "Open: ordinance/resolution texts, applicant and acreage, district boundaries/service/funding model, capital costs, alternatives, neutral questions, exact story/bill applicability, outcomes and graphics/social approval."
   }
 ]
