@@ -1755,7 +1755,7 @@
     "county": "Grand County",
     "category": "Planning",
     "date": "2026-12-14",
-    "time": "05:30 PM MT",
+    "time": "4:30 PM workshop; advertised data-center hearing 5:30 PM MT",
     "location": "125 E Center St Moab, UT 84532",
     "notice": "https://www.utah.gov/pmn/sitemap/notice/1128615.html",
     "description": "To hear public input on a text amendment to the Grand County Land Use Code prohibiting data centers.",
@@ -1764,6 +1764,31 @@
       {
         "title": "Data-center prohibition text amendment — public hearing",
         "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/data-center-code-hearings-december-2026.md"
+      },
+      {
+        "title": "Land Use Code Article 7 workshop",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129861.html",
+        "reviewStatus": "Agenda verified; underlying policy details not fully reviewed"
+      },
+      {
+        "title": "2027 planning meeting schedule",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129861.html",
+        "reviewStatus": "Agenda verified; underlying policy details not fully reviewed"
+      },
+      {
+        "title": "One-year extension of one appointed commissioner’s term",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129861.html",
+        "reviewStatus": "Agenda verified; underlying policy details not fully reviewed"
+      },
+      {
+        "title": "Housing/economic General Plan elements",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129861.html",
+        "reviewStatus": "Agenda verified; underlying policy details not fully reviewed"
+      },
+      {
+        "title": "Land Use Code rewrite Articles 8–11",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1129861.html",
+        "reviewStatus": "Agenda verified; underlying policy details not fully reviewed"
       }
     ],
     "issues": [
@@ -1773,9 +1798,9 @@
     "contactName": "Lisa Ceniceros",
     "contact": "planning@grandcountyutah.gov",
     "phone": "435-259-1343",
-    "packet": "https://www.utah.gov/pmn/files/1527765.pdf",
-    "publicComment": "In-person and Zoom hearing; Zoom instructions to appear with full agenda at least 24 hours beforehand.",
-    "verifiedOn": "2026-12-09",
+    "packet": "https://www.utah.gov/pmn/files/1530099.pdf",
+    "publicComment": "In person or Zoom/phone; meeting ID 420 993 8173; dial 669-900-6833, *6 to unmute. Three-minute hearing comments per notice.",
+    "verifiedOn": "2026-12-14",
     "sourcePosted": "December 04, 2026 12:18 PM",
     "sourceUpdated": "December 04, 2026 12:18 PM",
     "sourceAgenda": "To hear public input on a text amendment to the Grand County Land Use Code prohibiting data centers.",
@@ -1804,7 +1829,14 @@
         }
       ],
       "missing": "See preliminary brief for missing records and neutral questions."
-    }
+    },
+    "additionalNotices": [
+      {
+        "id": "1129861",
+        "url": "https://www.utah.gov/pmn/sitemap/notice/1129861.html",
+        "title": "Full regular-meeting agenda"
+      }
+    ]
   },
   {
     "id": "1126321",
@@ -3382,5 +3414,39 @@
     ],
     "verifiedOn": "2026-12-13",
     "researchNote": "Open: ordinance/resolution texts, applicant and acreage, district boundaries/service/funding model, capital costs, alternatives, neutral questions, exact story/bill applicability, outcomes and graphics/social approval."
+  },
+  {
+    "id": "1130647",
+    "title": "Tooele County Council work meeting — data-center ordinance, salaries and budget",
+    "body": "Tooele County Council",
+    "area": "Tooele County",
+    "date": "2026-12-15",
+    "time": "5:00 PM MT",
+    "location": "47 S Main Street, Tooele",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130647.html",
+    "status": "Scheduled",
+    "contact": "brittany.lopez@tooeleco.gov",
+    "publicComment": "No public-comment slot in retrieved agenda; YouTube viewing/archives at https://www.youtube.com/@tooelecounty8584. Viewing does not establish remote testimony.",
+    "description": "Discussion of re-adopting/amending Ordinance 2026-19 data-center rules, 2027 officer salaries and 2027 county budget. No final action is established by this work agenda.",
+    "agendaItems": [
+      {
+        "title": "Ordinance 2026-19 — data-center rules reconsideration/amendment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130647.html",
+        "reviewStatus": "Agenda verified; text/redline, costs, safeguards, prior vote and outcome unverified",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/tooele-county-december-15-ordinance-review.md"
+      },
+      {
+        "title": "Resolution 2026-36 — 2027 county officer salaries",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130647.html",
+        "reviewStatus": "Agenda verified; text/redline, costs, safeguards, prior vote and outcome unverified"
+      },
+      {
+        "title": "Resolution 2026-37 — 2027 county budget",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130647.html",
+        "reviewStatus": "Agenda verified; text/redline, costs, safeguards, prior vote and outcome unverified"
+      }
+    ],
+    "verifiedOn": "2026-12-14",
+    "researchNote": "Verify redline, rationale, prior adoption vote, regular-meeting action agenda, fiscal impacts and alternatives. Exact story/bill applicability and graphics approval open."
   }
 ]
