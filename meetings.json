@@ -3574,7 +3574,7 @@
     "phone": "(801)536-4342",
     "description": "Proposed renewal of North Davis Sewer District’s wastewater/biosolids permits, serving approximately 229,000 people and discharging toward Great Salt Lake bays. Portal ends January 13, 2027, but notice/PDF says January 13, 2026; deadline requires agency confirmation.",
     "sourceAgenda": "PURPOSE OF PUBLIC NOTICE The purpose of this public notice is to declare the Director of the Division of Water Quality's intention to renew a Utah Pollutant Discharge Elimination System (UPDES) Permit under the authority of the Utah Water Quality Act, Utah Code § 19-5-106(2)(g). The draft Permit and the Fact Sheet (collectively, the draft Permit documents) are available for review and comment. PERMIT INFORMATION PERMITTEE NAME: North Davis Sewer District FACILITY NAME: North Davis Sewer District Wastewater Treatment Plant MAILING ADDRESS: West 2200 South Syracuse, Utah 84075 TELEPHONE NUMBER: 801-825-0712 FACILITY LOCATION: 4252 West 2200 South Syracuse, Utah UPDES PERMIT NO.: UT0021741, UTL021741 PERMITTED OUTFALLS: 001, 003 OUTFALL LOCATION: 001; Located at latitude 40 05'04' and longitude 112 06'30' 003; Located near latitude 41 04'44' and longitude 112 12'14'. RECEIVING WATER: 001; Farmington Bay and then to the Great Salt Lake 003; Gilbert Bay and then to the Great Salt Lake BACKGROUND North Davis Sewer District (North Davis) operates a Water Reclamation Facility (Facility) which serves the municipalities of Clearfield, Clinton, Layton, Roy, Sunset, Syracuse and West Point; portions of unincorporated Davis and Weber Counties; Hill Air Force Base and the Freeport Center. The Facility discharges to an unnamed ditch that flows to Farmington Bay, which goes on to Gilbert Bay and the Great Salt Lake. North Davis serves a population of approximately 229,000. The permit includes Biosolids provisions. See draft Permit documents for more information. PUBLIC COMMENTS Pursuant to Utah Admin. Code R317-8-6(6.6), any interested person may submit written comments on the draft permit documents and may request a public hearing if no hearing has already been scheduled. A request for a public hearing shall be in writing and shall state the nature of the issues proposed to be raised in the hearing. All comments will be considered in making the final decision and shall be answered as provided in Utah Admin. Code R317-8-6(6.12). Commenters have an affirmative obligation to raise all reasonably ascertainable issues and submit all reasonably available arguments and factual grounds supporting their position, including all supporting material. Supporting material must be included in full and may not be incorporated by reference, unless the material is already part of the administrative record. Public comments are invited any time prior to the deadline of the close of business on January 13th, 2026. Written public comments can be submitted to: Dan Griffin, UPDES Individual Permits Section, Utah Division of Water Quality, PO Box 144870, Salt Lake City, Utah 84114-4870 or by email at: www.waterquality.utah.gov. After considering public comments, the Director of the Division of Water Quality will issue a final Permit decision. The draft Permit documents are available for public review under 'Public Participation' at www.waterquality.utah.gov. Additionally, if internet access is not available, a copy may be obtained by calling Daniel Griffin at 801-536-4387.",
-    "status": "Past notice",
+    "status": "Deadline unconfirmed",
     "agendaItems": [
       {
         "title": "Proposed renewal of North Davis Sewer District’s wastewater/biosolids permits, serving approximately 229,000 people and discharging toward Great Salt Lake bays. Portal ends January 13, 2027, but notice/PDF says January 13, 2026; deadline requires agency confirmation.",
@@ -3582,8 +3582,14 @@
         "reviewStatus": "Preliminary; primary agreements, costs, safeguards, outcomes, story/bill applicability and social readiness open"
       }
     ],
-    "verifiedOn": "2026-12-15",
-    "researchNote": "Preliminary; confirm date conflicts where flagged. Underlying evidence, prior votes, costs/beneficiaries, risks, alternatives, safeguards, questions, outcomes and exact story/bill applicability remain open."
+    "verifiedOn": "2026-12-16",
+    "researchNote": "Draft permit and fact sheet retrieved; not fully reviewed. Fact sheet: approximately 242,000 population, 34 MGD design, 65 MGD peak, 102 MGD storm peak; notice says approximately 229,000. Date and population discrepancies unresolved; permit remains draft.",
+    "deadlineConflict": "Portal end January 13, 2027, 5 p.m.; narrative January 13, 2026. Do not treat December 14 start as expired deadline.",
+    "attachments": [
+      "https://www.utah.gov/pmn/files/1533231.pdf",
+      "https://www.utah.gov/pmn/files/1533233.pdf",
+      "https://www.utah.gov/pmn/files/1533235.pdf"
+    ]
   },
   {
     "id": "1130847",
@@ -3768,16 +3774,55 @@
     "phone": "801-430-8366",
     "description": "Considers Summit Powder Mountain’s amended/restated master annexation/development agreement, Resolution 2026-13; $292,519.37 invoices; audit, PRV refunds and procurement. Portal says December 15 at 3 p.m., but agenda text says November 10; confirm date.",
     "sourceAgenda": "MEETING NOTICE OF THE POWDER MOUNTAIN WATER and SEWER IMPROVEMENT DISTRICT Public Notice is hereby given that the Powder Mountain Water and Sewer Improvement District will hold a public meeting at the District Office located at 3923 N. Wolf Creek Dr., Eden, UT 84310 commencing on November 10, 2026, at 3:00PM Mountain Time (All Board Members and staff will be participating VIA Zoom Meeting ID: 327 888 9056. Send email comments to info@pmwsid.gov or jstrong@pmwsid.gov. Members of the public who want to attend this meeting in-person: Please call 801-430-8366 when you arrive at Powder HQ so the District Clerk can let you into the building and show you to the meeting room. The Agenda for the meeting consists of the following: A. Welcome - Chair Andrew Stark B. Public Comments C. Treasurer's Report D. Approval of Consent Items: - Approval of December Invoices to be paid in the amount of $292,519.37 - Approval of October & November Meeting Minutes E. Business Items: - Audit Review - Heather Christopherson, Ulrich & Associates - Approval of Resolution 2026-13 - Resolution to Approve Amended and Restated Master Annexation and Development Agreement for Summit Powder Mountain Development Project. - Refund/Rebate for customers installing PRV in their homes - Procurement/Surplus - Spare Parts Purchase - Mark Pappas - Requested Refund - 2027 Board Meetings Schedule - Accounts where credit card payment was recorded but not processed F. District Manager Update: - Child Richards Financial Status Update - Brief Chlorination & Snow Making Update - 2026 Audit to Begin G. Request for motion to adjourn the public meeting for a closed strategy session to discuss the acquisition of real property, including any form of water right, and any pending or reasonably imminent litigation. H. Request for motion to reconvene public meeting. I. Action items J. Adjourn CERTIFICATE OF POSTING The undersigned, duly appointed District Clerk for Powder Mountain Water and Sewer Improvement District Office does hereby certify that the above notice and agenda was posted as required by law this December 14, 2026. _______________________________ Britney Swain In compliance with the American Disabilities Act, persons needing auxiliary series for these meetings should call the District Office 801-430-8366 at least 24 hrs. prior to the meeting. ____________________________________________________________________________________________________",
-    "status": "Scheduled",
+    "status": "Past meeting — outcome unverified",
     "agendaItems": [
       {
-        "title": "Considers Summit Powder Mountain’s amended/restated master annexation/development agreement, Resolution 2026-13; $292,519.37 invoices; audit, PRV refunds and procurement. Portal says December 15 at 3 p.m., but agenda text says November 10; confirm date.",
-        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html",
-        "reviewStatus": "Preliminary; primary agreements, costs, safeguards, outcomes, story/bill applicability and social readiness open"
+        "title": "Audit Review",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Heather Christopherson, Ulrich & Associates",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Approval of Resolution 2026-13",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Resolution to Approve Amended and Restated Master Annexation and Development Agreement for Summit Powder Mountain Development Project.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Refund/Rebate for customers installing PRV in their homes",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Procurement/Surplus",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Spare Parts Purchase",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Mark Pappas",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Requested Refund",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "2027 Board Meetings Schedule",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
+      },
+      {
+        "title": "Accounts where credit card payment was recorded but not processed ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130935.html"
       }
     ],
-    "verifiedOn": "2026-12-15",
-    "researchNote": "Preliminary; confirm date conflicts where flagged. Underlying evidence, prior votes, costs/beneficiaries, risks, alternatives, safeguards, questions, outcomes and exact story/bill applicability remain open."
+    "verifiedOn": "2026-12-16",
+    "researchNote": "December 15 edit resolves prior November text/date conflict. Resolution 2026-13 proposes amended/restated Summit Powder Mountain agreement; $292,519.37 invoices. Agreement and actual votes not reviewed."
   },
   {
     "id": "1107357",
@@ -3911,5 +3956,735 @@
     ],
     "researchNote": "Draft budget read. Governance redline, fee amount, debt terms, safeguards, outcome and exact story/bill links unverified.",
     "verifiedOn": "2026-12-15"
+  },
+  {
+    "id": "1131473",
+    "title": "Weber County — Public Notice of Vacancy on the Little Mountain Service Area Board",
+    "body": "Weber County Commission",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2027-01-17",
+    "time": "5:00 PM MT",
+    "location": "2380 Washington Blvd., Suite 360 Ogden, UT 84401",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131473.html",
+    "contact": "shalacy@co.weber.ut.us",
+    "phone": "8013998406",
+    "status": "Deadline",
+    "agendaItems": [
+      {
+        "title": "One Little Mountain Service Area Board vacancy; applications through January 17, 2027, 5 p.m.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131473.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16"
+  },
+  {
+    "id": "1131399",
+    "title": "Washington Terrace — Notice of City Council Meeting Cancellation",
+    "body": "City Council",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-12-15",
+    "time": "05:00 PM MT",
+    "location": "5249 South 400 East Washington Terrace, UT 84405",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131399.html",
+    "contact": "notapplicable@noemailprovided.gov",
+    "phone": "NULL",
+    "status": "Canceled",
+    "agendaItems": [
+      {
+        "title": "December 15 council meeting cancelled; next regular meeting listed January 5, 2027.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131399.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16",
+    "packet": "https://www.utah.gov/pmn/files/1533849.pdf"
+  },
+  {
+    "id": "1131401",
+    "title": "Ogden School District — Ogden School District Regular Meeting",
+    "body": "Board of Education, Ogden City School District",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-12-17",
+    "time": "05:30 PM MT",
+    "location": "Ogden School District, Henry Barker Board Room 1950 Monroe Blvd. Ogden, UT 84401",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+    "contact": "giln@ogdensd.org",
+    "phone": "801-737-7301",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Welcome, pledge and student/staff recognitions",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Public participation",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Personnel actions and LEA licenses",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Board financial reports and minutes",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Policy second readings 3.113 / 5.101; awareness policies",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Policy first readings 3.114 / 4.100 / 4.102 / 4.103 / 6.107 / 7.300",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Student representative, superintendent and business administrator reports",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Closed session if needed; adjourn",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131401.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16"
+  },
+  {
+    "id": "1131223",
+    "title": "Weber County — Administrative Review",
+    "body": "Weber County Planning Division",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-12-16",
+    "time": "01:00 PM MT",
+    "location": "2380 Washington Blvd 2nd Floor Suite 240 Ogden, UT 84401",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131223.html",
+    "contact": "mborchert@webercountyutah.gov",
+    "phone": "(801)399-8761",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "December 9 minutes",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131223.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Alba final subdivision phases 1–5: 38 total lots at approximately 6965 E Powder Mountain Road, DRR-1; UVAP1090326 / 2090326 / 3090326 / 4090326 / 5090326",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131223.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/december-16-17-2026-priority-review.md"
+      },
+      {
+        "title": "DR 2024-10: 4,000-square-foot accessory storage building, 719 S 6700 W, A-1",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131223.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16",
+    "briefing": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/december-16-17-2026-priority-review.md",
+    "packet": "https://www.utah.gov/pmn/files/1533631.pdf"
+  },
+  {
+    "id": "1121611",
+    "title": "Military Installation Development Authority — MIDA Board Meeting",
+    "body": "MIDA Board",
+    "area": "Statewide",
+    "county": "Statewide",
+    "date": "2026-11-10",
+    "time": "09:30 AM MT",
+    "location": "N/A N/A N/A, UT 84037",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1121611.html",
+    "contact": "mnebeker@midaut.org",
+    "phone": "801-251-6342",
+    "status": "Past meeting — outcome unverified",
+    "agendaItems": [
+      {
+        "title": "October 22 minutes",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1121611.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Resolution 2026-27: Jefferson Moss recognition and Lance Soffe nonvoting appointment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1121611.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Resolution 2026-28: interlocal capital pledge agreements and delegated determinations",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1121611.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Resolution 2026-29: Veterans Day recognition",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1121611.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16",
+    "packet": "https://www.utah.gov/pmn/files/1514013.m4a"
+  },
+  {
+    "id": "1130773",
+    "title": "St. George — City Council Regular Meeting Agenda",
+    "body": "City Council",
+    "area": "Washington County",
+    "county": "Washington County",
+    "date": "2026-12-17",
+    "time": "05:00 PM MT",
+    "location": "61 South Main Street St. George, UT 84770",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+    "contact": "christina.fernandez@sgcityutah.gov",
+    "phone": "(435)627-4003",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Recognitions",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: Utah Capital Strategies annual lobbying contract $72,000",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: Curly Hollow Adventure Park water-district grant $311,397",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: $6,748.64 unclaimed funds and 77 property items",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: surplus police equipment donation to Paiute County",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: Dixie Power streetlighting agreement $165,067.17",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: PSI event fee waivers",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: Downtown Farmers Market 2027 fee waivers",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent: November 19 and December 3 minutes",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Resolution 2026-029R: master fee schedule",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Ordinance 2026-096: vicious-animal definitions",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Ordinance 2026-097: blasting standards",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Ordinance 2026-098: data-center, associated power plant and solar new-application pause up to six months",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/december-16-17-2026-priority-review.md"
+      },
+      {
+        "title": "Ordinance 2026-099: 12.49-acre Northern St George general-plan amendment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Ordinance 2026-100: 47.5-acre Northern St George rezoning to R-1-10",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Ordinance 2026-101: 2.32-acre Irvine Retail Buildings 1 & 2",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Board appointments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Reports",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Closed meeting request",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130773.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16",
+    "briefing": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/december-16-17-2026-priority-review.md",
+    "publicComment": "Notice does not specify a general comment period or remote participation; verify with recorder.",
+    "packet": "https://www.utah.gov/pmn/files/1532637.pdf"
+  },
+  {
+    "id": "1130485",
+    "title": "Springville — Planning Commission Public Hearing Notice",
+    "body": "Public Notices",
+    "area": "Utah County",
+    "county": "Utah County",
+    "date": "2026-12-22",
+    "time": "07:00 PM MT",
+    "location": "110 S Main Springville, UT 84663",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130485.html",
+    "contact": "kcrane@springvilleutah.gov",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Planning commissioner recusal/removal text amendment to Title 11 Chapter 2 Article 2",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130485.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Wildland Urban Interface overlay zoning-map amendment",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130485.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16",
+    "publicComment": "Public invited to attend and comment; commission recommendation, later council decision.",
+    "packet": "https://www.utah.gov/pmn/files/1532029.pdf"
+  },
+  {
+    "id": "1128439",
+    "title": "Sanpete County — Sanpete County Commission Public Hearing",
+    "body": "Sanpete County Commission",
+    "area": "Sanpete County",
+    "county": "Sanpete County",
+    "date": "2026-12-22",
+    "time": "6:00 PM MT",
+    "location": "160 N. Main Street Ste. 302 Manti, UT 84642",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1128439.html",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Amend 2026 budget",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128439.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "2027 budget hearing at 6 p.m.; adoption scheduled at 6:30 p.m.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1128439.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16",
+    "publicComment": "In-person hearing; public electronic attendance not adopted."
+  },
+  {
+    "id": "1130035-20261222",
+    "title": "Daggett County — Daggett County MBA",
+    "body": "Daggett County Municipal Building Authority",
+    "area": "Daggett County",
+    "county": "Daggett County",
+    "date": "2026-12-22",
+    "time": "10:00 AM MT",
+    "location": "95 N 1st W P.O Box 400 Manila, UT 84046",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130035.html",
+    "contact": "larindai@daggettcounty.org",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "2026 budget amendments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130035.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Proposed 2027 budget",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130035.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "December 22 occurrence explicitly in narrative although portal start is December 15. Preserve separate occurrence. Budget figures, prior hearing outcome, safeguards and later written comment options unverified.",
+    "verifiedOn": "2026-12-16",
+    "publicComment": "In-person hearing; meet.google.com/ewi-tjqt-axg. Notice written-comment deadline December 14, 5 p.m. is past; no new written deadline verified.",
+    "packet": "https://www.utah.gov/pmn/files/1530565.pdf"
+  },
+  {
+    "id": "1130029-20261222",
+    "title": "Daggett County — Daggett County 2026 Budget Amendments As Well As The Proposed Daggett County 2027 Being Considered For Adoption.",
+    "body": "Daggett County Commission",
+    "area": "Daggett County",
+    "county": "Daggett County",
+    "date": "2026-12-22",
+    "time": "10:30 AM MT",
+    "location": "95 N 1st W P.O Box 400 Manila, UT 84046",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130029.html",
+    "contact": "larindai@daggettcounty.org",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "2026 budget amendments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130029.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Proposed 2027 budget",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130029.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "December 22 occurrence explicitly in narrative although portal start is December 15. Preserve separate occurrence. Budget figures, prior hearing outcome, safeguards and later written comment options unverified.",
+    "verifiedOn": "2026-12-16",
+    "publicComment": "In-person hearing; meet.google.com/ewi-tjqt-axg. Notice written-comment deadline December 14, 5 p.m. is past; no new written deadline verified.",
+    "packet": "https://www.utah.gov/pmn/files/1530555.pdf"
+  },
+  {
+    "id": "1131355",
+    "title": "Utah County — December 16, 2026 Board of Commissioners of Utah County, UT Public Meeting and Hearing",
+    "body": "Board of Commissioners of Utah County",
+    "area": "Utah County",
+    "county": "Utah County",
+    "date": "2026-12-16",
+    "time": "2:00 PM MT",
+    "location": "100 East Center Street Room 1400 Provo, UT 84606",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+    "contact": "commissionclerk@utahcounty.gov",
+    "status": "Scheduled",
+    "agendaItems": [
+      {
+        "title": "Hearing 1: ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Consent 2: ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 1: RATIFICATION OF WARRANT REGISTER FOR 11/29/2026 - 12/05/2026 INCLUDING NOTES AND COMMENTS FROM THE COMMISSIONERS AS RECORDED ON THE INTERNAL SYSTEM -Jolynn Clegg, Clerk",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 2: APPROVAL OF THE PAYROLL WARRANT SUMMARY FOR PAY PERIOD 25-2026 -Jolynn Clegg, Clerk",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 3: APPROVAL OF THE MINUTES FOR THE DECEMBER 2, 2026 BOARD OF COMMISSIONERS OF UTAH COUNTY, UTAH PUBLIC MEETING -Jolynn Clegg, Clerk",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 4: APPROVE AND AUTHORIZE THE SIGNING OF A SETTLEMENT AGREEMENT. -Zachary Zundel, Attorney",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 5: APPROVE AND AUTHORIZE THE SIGNING OF RENEWAL AGREEMENT WITH WESTLAW ADVANTAGE -Zachary Zundel, Attorney",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 6: APPROVE AND AUTHORIZE AGREEMENT BETWEEN UTAH COUNTY AND MJC LAW UTAH PLLC FOR SERVICES AS A HEARING OFFICER FOR THE BOARD OF EQUALIZATION. -Burt Harvey, Auditor",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 7: RESOLUTION AUTHORIZING ADJUSTMENTS OF TAXES AS SPECIFIED IN BOE LETTER #302 AND LETTER #60565 DATED DECEMBER 11,",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 2026: -Burt Harvey, Auditor",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 8: ADOPT A RESOLUTION AND AUTHORIZE THE SIGNING OF AN INTERLOCAL COOPERATION AGREEMENT BETWEEN UTAH COUNTY AND NORTH POINTE SOLID WASTE SPECIAL SERVICE DISTRICT. -Juli Van Ginkel, Health",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 9: ADOPT A RESOLUTION AND AUTHORIZE THE SIGNING OF AN INTERLOCAL COOPERATION AGREEMENT BETWEEN UTAH COUNTY AND SOUTH UTAH VALLEY SOLID WASTE SPECIAL SERVICE DISTRICT. -Juli Van Ginkel, Health",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 10: APPROVE THE UTAH COUNTY 2027 WILDLAND FIRE COOPERATIVE SYSTEM PARTICIPATION COMMITMENT STATEMENT -Chris Jensen, Sheriff",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 11: APPROVE A RADKIDS AGREEMENT FOR AN INSTRUCTOR CERTIFICATION COURSE -Amy Andrus, Sheriff",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "Recognition 12: TO APPROVE TAX CREDITS AND REFUNDS RECOMMENDED BY THE COUNTY TREASURER'S OFFICE IN CANCELLATION LETTER #20509 -Randilyn Warner, Treasurer ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 1: APPROVE AND AUTHORIZE THE SIGNING OF AGREEMENT WITH MAGNET FORENSICS FOR FORENSICS SOFTWARE -Zachary Zundel, Attorney",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 2: APPROVE AND AUTHORIZE A RESOLUTION ADOPTING THE UPDATED UTAH COUNTY SAFEGUARDING ASSETS POLICY REPLACING RESOLUTION NO. 2026-760. -Gina Tanner, Auditor",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 3: APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT BETWEEN UTAH COUNTY AND UTAH LAKE AUTHORITY FOR CONTRIBUTION TO THE UTAH LAKE NATURE CENTER PROJECT -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 4: APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT BETWEEN UTAH COUNTY AND TABITHA'S WAY LOCAL FOOD PANTRY FOR WAREHOUSE EQUIPMENT -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 5: APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT WITH ASPEN PEAKS SCHOOL DISTRICT FOR AN AGRICULTURE PROTECTION CONSERVATION EASEMENT EDUCATION FARM -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 6: A RESOLUTION OF THE UTAH COUNTY COMMISSION PROCLAIMING DECEMBER 18, 2026, AS 'BYU COUGARS PLAYOFF DAY' IN UTAH COUNTY -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 7: APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT WITH DOWNTOWN PROVO INC FOR TRT EXPENDITURE OF FUNDS FOR 2027 MARKETING PROJECTS -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 8: ADOPT A RESOLUTION AUTHORIZING THE SIGNING OF AN AMENDMENT TO INTERLOCAL AGREEMENT 2025-118 WITH PROVO CITY FOR THE PROVO AIRPORT EXPANSION PROJECT -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 9: APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT BETWEEN UTAH COUNTY AND UTAH VALLEY CONVENTION AND VISITORS BUREAU, INC. (EXPLORE UTAH VALLEY) FOR VISITOR AND PROMOTION MANAGEMENT SERVICES. -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 10: APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT BETWEEN UTAH COUNTY AND UTAH VALLEY CONVENTION AND VISITORS BUREAU, INC. (EXPLORE UTAH VALLEY) FOR AIRPORT ROUTE DEVELOPMENT FUNDS -Skyler Beltran, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 11: APPROVE PROPERTY TAX ACTIONS INCLUDED IN RECOMMENDATION LETTER 2026-14 -Adam Beck, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 12: APPROVE A MEMORANDUM OF UNDERSTANDING (MOU) WITH LINDON CITY FOR TRCC/TRT EXPENDITURE OF FUNDS FOR THE NUTRICOST COMPLEX. -Adam Beck, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 13: APPROVE A RESOLUTION AUTHORIZING THE EXECUTION OF AN INTERLOCAL COOPERATION AGREEMENT BETWEEN UTAH COUNTY AND UTAH CITY WEST PUBLIC INFRASTRUCTURE DISTRICT REGARDING TOURISM TAX REVENUE FOR THE UTAH CITY PERFORMING ARTS & CULTURAL CENTER -Adam Beck, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 14: APPROVE THE SIGNING OF A SPONSORSHIP AGREEMENT BETWEEN UTAH COUNTY AND ANGELUS THEATRE -Adam Beck, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 15: ADOPT A RESOLUTION AUTHORIZING THE SIGNING OF THE FIRST AMENDMENT TO INTERLOCAL AGREEMENT 2026-877 WITH HIGHLAND CITY FOR HIGHLAND GLEN PARK, HIGHLAND CITY CEMETERY, AND STEVEN'S LANE REPAIRS -Brittany Thorley, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 16: APPROVE THE EXECUTION OF AN AGREEMENT WITH UTAH STATE UNIVERSITY FOR EXTENSION SERVICES FOR 2027 -Brittany Thorley, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 17: APPROVE AND AUTHORIZE THE SIGNING OF A RESOLUTION APPROVING AND AUTHORIZING ADDENDUM NUMBER 5 TO THE UTAH COUNTY FAIR INTERLOCAL COOPERATION AGREEMENT WITH SPANISH FORK CITY. -Jed Webb, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 18: APPROVE AND AUTHORIZE THE SIGNING OF A MULTI-YEAR AGREEMENT BETWEEN UTAH COUNTY AND THE UTAH COUNTY PUBLIC DEFENDER ASSOCIATION FOR THE PROVISION OF LEGAL DEFENSE. -Jed Webb, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 19: APPROVE AN ORDINANCE ADOPTING THE AMENDMENT TO THE FINAL QUICKSILVER SOLAR PROJECT COMMUNITY REINVESTMENT PROJECT AREA PLAN TO REMOVE CERTAIN PARCELS FROM THE PROJECT AREA AS APPROVED BY THE UTAH COUNTY COMMUNITY REINVESTMENT AGENCY. -Jed Webb, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 20: APPROVE AND AUTHORIZE THE SIGNING OF A RESOLUTION AMENDING THE 2026 UTAH COUNTY BUDGET. -Aileen Conder, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 21: APPROVE AND AUTHORIZE THE SIGNING OF A NOTICE OF VACANCY ON THE NORTH POINTE SOLID WASTE SPECIAL SERVICE DISTRICT CONTROL BOARD. -Aileen Conder, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 22: APPROVE AND AUTHORIZE THE SIGNING OF A NOTICE OF VACANCY ON THE UTAH VALLEY ROAD SPECIAL SERVICE DISTRICT ADMINISTRATIVE CONTROL BOARD. -Aileen Conder, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 23: APPROVE AND AUTHORIZE THE SIGNING OF A RESOLUTION OF REAPPOINTMENTS OF BOARD MEMBERS TO THE UTAH COUNTY BOARD OF HEALTH. -Aileen Conder, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 24: APPROVE AND ADOPT AN ORDINANCE AMENDING UTAH COUNTY CODE SECTION 2.05 COUNTY CONSTABLES. -Aileen Conder, Commission",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 25: APPROVAL OF 2025 CONSOLIDATED ANNUAL PERFORMANCE AND EVALUATION REPORT (CAPER) FOR THE UTAH COUNTY COMMUNITY DEVELOPMENT BLOCK GRANT (CDBG) PROGRAM. -Philip Keeve, Community Development",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 26: ADOPT A RESOLUTION AUTHORIZING THE HEALTH PROMOTION AND PREVENTION DIRECTOR TO EXECUTE TANF LANDLORD AND MORTGAGE AGREEMENTS ON BEHALF OF UTAH COUNTY -Brittany Thorley, Health",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 27: APPROVE AND AUTHORIZE A RESOLUTION SETTING THE SALARIES OF ELECTED OFFICERS , PURSUANT TO UTAH CODE 17-66-401 AND THE ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 28: APPROVE AND AUTHORIZE AN ADMINISTRATIVE TRANSFER OF EIGHT (8) FULL-TIME, GRANT FUNDED, CAREER SERVICE POSITIONS FROM COUNTY ADMINISTRATION OR COMMUNITY SERVICES TO THE HEALTH PROMOTIONS DIVISION OF THE HEALTH DEPARTMENT: ONE (1) YOUTH JUSTICE COALITION COORDINATOR, ONE (1) BUSINESS COMMUNITY LIAISON, ONE (1) HUMAN SERVICES MANAGER, AND FIVE (5) RESOURCE INTEGRATION COACHES. ADDITIONALLY, DELETE ONE (1) UNFILLED DATA, OUTCOMES, AND COMPLIANCE SPECIALIST POSITION. [STAFFING PLAN DETAILS FOR HR USE: DELETE POSITION-03209; CHANGE ACCOUNT ON OTHER POSITIONS TO HEALTH PROMOTION ADMINISTRATION: 230-4130] -Merritt Fullmer, Human Resources",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 29: AUTHORIZE A CHANGE TO THE STAFFING PLAN IN THE CHILDREN'S JUSTICE CENTER. DELETE ONE (1), 0.5 FTE, CAREER SERVICE, VICTIM ADVOCATE COORDINATOR II; UPGRADE ONE (1), CAREER SERVICE, VICTIM ADVOCATE COORDINATOR I TO CAREER SERVICE, VICTIM ADVOCATE COORDINATOR SUPERVISOR; UPGRADE ONE (1), 0.75 TO 1.0 FTE, CAREER SERVICE, VICTIM ADVOCATE COORDINATOR II; AND UPGRADE ONE (1), CAREER SERVICE, VICTIM ADVOCATE COORDINATOR I TO CAREER SERVICE, VICTIM ADVOCATE COORDINATOR II POSITION TO ALLOW FOR CAREER LADDER ADVANCEMENT. [STAFFING PLAN DETAILS FOR HR USE: ACCOUNT CJC: 231-4000, DELETE POSITION-02643; UPGRADE POSITION (TBD) TO SUPERVISOR; UPGRADE POSITION-01318 FTE 0.75 TO 1.0; UPGRADE POSITION-02349 TO VAC II; SUPERVISORY ORG: CJC - CLINICAL SUPERVISOR; CJC - EXECUTIVE DIRECTOR] -Mhai Lee, Human Resources",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 30: APPROVE PROPOSED AMENDMENTS TO POLICY 2-2500: INFORMATION TECHNOLOGY SECURITY AND ACCEPTABLE USE. -Patrick Wawro, Information Systems",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 31: RATIFY THE SIGNING OF A NO-COST TIME-EXTENSION AMENDMENT TO THE USDA NRCS NOTICE OF AWARD FOR THE SANTAQUIN DEBRIS BASIN REHABILITATION DESIGN PROJECT. -RICHARD NIELSON, Public Works",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 32: APPROVE AND AUTHORIZE THE SIGNING OF AN AGREEMENT WITH PROFESSIONAL SERVICES INDUSTRIES, INC. (PSI), TO PERFORM INSPECTIONS, TESTS, AND OTHER SERVICES RELATED TO THE UTAH LAKE SHORELINE TRAIL. -RICHARD NIELSON, Public Works",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 33: APPROVE AND AUTHORIZE A BETTERMENT AGREEMENT WITH THE UTAH DEPARTMENT OF TRANSPORTATION FOR THE UTAH LAKE TRAIL PORTION OF THE GENEVA ROAD PROJECT PIN 19313 -Richard Nielson, Public Works",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 34: APPROVE AND AUTHORIZE THE SIGNING OF A MEMO AUTHORIZING AN INCREASE TO THE COUNTY FLEET. -RICHARD NIELSON, Public Works",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 35: APPROVE AND AUTHORIZE THE SIGNING OF A MEMO REQUESTING AN INCREASE TO THE COUNTY FLEET BY RETAINING VEHICLE #702435 FOR THE UTAH COUNTY SHERIFF'S OFFICE JUDICIAL SUPPORT BUREAU. -RICHARD NIELSON, Public Works",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 36: APPROVE AND AUTHORIZE THE SIGNING OF A QUIT CLAIM DEED FOR PARCEL #19:001:0178 TO PAUL AND LISA RIDDLE. -Richard Nielson, Public Works",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 37: APPROVE AND AUTHORIZE THE SIGNING OF A REAL ESTATE PURCHASE AGREEMENT BETWEEN DJJ LTD (ET AL) AND UTAH COUNTY. -RICHARD NIELSON, Public Works",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 38: APPROVE A RESOLUTION AUTHORIZING THE EXECUTION OF AN INTERLOCAL COOPERATION AGREEMENT ESTABLISHING THE UTAH COUNTY SPECIAL RESPONSE TEAM -Patrick Carlson, Sheriff",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 39: DECLARE UTAH COUNTY SHERIFF'S OFFICE K9 ZARG AS SURPLUS DUE TO MEDICAL RETIREMENT AND DEATH AND TRANSFER OWNERSHIP OF REMAINS TO DEPT. GREER HAYMOND -Doug Willes, Sheriff",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 40: APPROVE A MASTER SERVICES AGREEMENT WITH SECURUS TECHNOLOGIES, LLC -Shawn Chipman , Sheriff",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 41: APPROVE AND SET A DATE, TIME AND LOCATION FOR A CLOSED MEETING TO DISCUSS THE CHARACTER, PROFESSIONAL COMPETENCE, OR PHYSICAL OR MENTAL HEALTH OF AN INDIVIDUAL OR INDIVIDUALS, FOR TODAY'S DATE, AT THIS LOCATION, FOLLOWING THE COMPLETION OF THE ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 42: APPROVE AND SET A DATE, TIME AND LOCATION FOR A CLOSED MEETING FOR A STRATEGY SESSION TO DISCUSS THE PURCHASE, EXCHANGE, OR LEASE OF REAL PROPERTY, WATER RIGHTS, OR WATER SHARES, FOR TODAY'S DATE, AT THIS LOCATION, FOLLOWING THE COMPLETION OF THE ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 43: APPROVE AND SET A DATE, TIME AND LOCATION FOR A CLOSED MEETING FOR A STRATEGY SESSION TO DISCUSS THE SALE OF REAL PROPERTY, WATER RIGHTS, OR WATER SHARES, PREVIOUSLY PUBLICLY NOTICED FOR SALE, FOR TODAY'S DATE, AT THIS LOCATION, FOLLOWING THE COMPLETION OF THE ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 44: APPROVE AND SET A DATE, TIME AND LOCATION FOR A CLOSED MEETING FOR A STRATEGY SESSION TO DISCUSS PENDING OR REASONABLY IMMINENT LITIGATION, FOR TODAY'S DATE, AT THIS LOCATION, FOLLOWING THE COMPLETION OF THE ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      },
+      {
+        "title": "undefined 1: ",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131355.html",
+        "reviewStatus": "Agenda evidence only; substantive research incomplete"
+      }
+    ],
+    "researchNote": "Primary notice read. Packet terms, prior votes, fiscal/capacity evidence, safeguards, outcomes and exact story/bill applicability remain unverified; review item-level gaps.",
+    "verifiedOn": "2026-12-16",
+    "briefing": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/december-16-17-2026-priority-review.md",
+    "publicComment": "In person at anchor; normally two minutes each. Viewing https://www.youtube.com/@UtahCountyGovernment/streams"
   }
 ]
