@@ -4683,5 +4683,124 @@
     "verifiedOn": "2026-12-16",
     "briefing": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/december-16-17-2026-priority-review.md",
     "publicComment": "In person at anchor; normally two minutes each. Viewing https://www.youtube.com/@UtahCountyGovernment/streams"
+  },
+  {
+    "id": "1119065",
+    "title": "North Ogden — Planning Commission Meeting",
+    "body": "Land Use Authority/Planning Commission",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-11-04",
+    "time": "06:00 PM MT",
+    "location": "515 E 2600 N North Ogden, UT 84414",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1119065.html",
+    "packet": "https://www.utah.gov/pmn/files/1511549.MP3",
+    "status": "Past meeting — outcome unverified",
+    "description": "The updated November 4 notice lists Altura’s amended/restated development agreement and annexation recommendation on approximately 500 acres of Marriott family land. The December 17 edit includes supporting records; decisions remain unverified.",
+    "agendaItems": [
+      {
+        "title": "The updated November 4 notice lists Altura’s amended/restated development agreement and annexation recommendation on approximately 500 acres of Marriott family land. The December 17 edit includes supporting records; decisions remain unverified.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1119065.html",
+        "reviewStatus": "Preliminary; individual item breakdown and substantive research outstanding"
+      }
+    ],
+    "researchNote": "Costs, contract terms, prior votes, safeguards, alternatives, outcomes and exact story/bill applicability remain unverified.",
+    "verifiedOn": "2026-12-18"
+  },
+  {
+    "id": "1131863",
+    "title": "West Haven City — Planning Commission Meeting - Cancelled",
+    "body": "West Haven Planning Commission",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-12-23",
+    "time": "06:00 PM MT",
+    "location": "4150 S 3900 W West Haven, UT 84401",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131863.html",
+    "packet": "https://www.utah.gov/pmn/files/1535083.pdf",
+    "contact": "jamieb@westhavenut.gov",
+    "status": "Canceled",
+    "description": "West Haven cancelled its December 23 planning commission meeting.",
+    "agendaItems": [
+      {
+        "title": "West Haven cancelled its December 23 planning commission meeting.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131863.html",
+        "reviewStatus": "Preliminary; individual item breakdown and substantive research outstanding"
+      }
+    ],
+    "researchNote": "Costs, contract terms, prior votes, safeguards, alternatives, outcomes and exact story/bill applicability remain unverified.",
+    "verifiedOn": "2026-12-18"
+  },
+  {
+    "id": "1131821",
+    "title": "Roy — Planning Commission",
+    "body": "Planning Commission",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-12-22",
+    "time": "06:00 PM MT",
+    "location": "5051 S 1900 W Roy, UT 84067",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131821.html",
+    "packet": "https://www.utah.gov/pmn/files/1534971.pdf",
+    "contact": "sparkinson@royutah.gov",
+    "status": "Canceled",
+    "description": "Roy cancelled its December 22 planning commission meeting.",
+    "agendaItems": [
+      {
+        "title": "Roy cancelled its December 22 planning commission meeting.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131821.html",
+        "reviewStatus": "Preliminary; individual item breakdown and substantive research outstanding"
+      }
+    ],
+    "researchNote": "Costs, contract terms, prior votes, safeguards, alternatives, outcomes and exact story/bill applicability remain unverified.",
+    "verifiedOn": "2026-12-18"
+  },
+  {
+    "id": "1131963",
+    "title": "North Ogden — City Council Meeting",
+    "body": "City Council",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-12-22",
+    "time": "06:00 PM MT",
+    "location": "515 E 2600 North North Ogden, UT 84414",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131963.html",
+    "packet": "https://www.utah.gov/pmn/files/1535349.pdf",
+    "contact": "rstrand@northogdencity.gov",
+    "status": "Scheduled",
+    "description": "North Ogden will consider Ordinance 2026-27 on residential fire sprinklers and Ordinance 2026-28 adopting the wildland-urban interface code/map. The agenda also includes the senior-center sound partnership, 2027 meeting schedule and minutes.",
+    "agendaItems": [
+      {
+        "title": "North Ogden will consider Ordinance 2026-27 on residential fire sprinklers and Ordinance 2026-28 adopting the wildland-urban interface code/map. The agenda also includes the senior-center sound partnership, 2027 meeting schedule and minutes.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131963.html",
+        "reviewStatus": "Preliminary; individual item breakdown and substantive research outstanding"
+      }
+    ],
+    "researchNote": "Costs, contract terms, prior votes, safeguards, alternatives, outcomes and exact story/bill applicability remain unverified.",
+    "verifiedOn": "2026-12-18"
+  },
+  {
+    "id": "1131999",
+    "title": "West Haven Special Service District — West Haven Special Service District Board Meeting",
+    "body": "West Haven Special Service District Board",
+    "area": "Weber County",
+    "county": "Weber County",
+    "date": "2026-12-21",
+    "time": "06:30 PM MT",
+    "location": "4150 S 3900 W West Haven, UT 84401",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131999.html",
+    "packet": "https://www.utah.gov/pmn/files/1535455.pdf",
+    "contact": "csully@westhavenut.gov",
+    "status": "Scheduled",
+    "description": "The board will consider Corrio’s 2700 W Lift Station completion extension, liquidated damages/debarment and Pay App 12, plus a $15,530 Alta Excavation sewer-manhole award. Consent payments include $466,303 treatment fees and $49,482.33 administrative services; a litigation strategy session is also listed.",
+    "agendaItems": [
+      {
+        "title": "The board will consider Corrio’s 2700 W Lift Station completion extension, liquidated damages/debarment and Pay App 12, plus a $15,530 Alta Excavation sewer-manhole award. Consent payments include $466,303 treatment fees and $49,482.33 administrative services; a litigation strategy session is also listed.",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131999.html",
+        "reviewStatus": "Preliminary; individual item breakdown and substantive research outstanding"
+      }
+    ],
+    "researchNote": "Costs, contract terms, prior votes, safeguards, alternatives, outcomes and exact story/bill applicability remain unverified.",
+    "verifiedOn": "2026-12-18"
   }
 ]
