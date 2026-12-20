@@ -4795,13 +4795,36 @@
     "description": "The board will consider Corrio’s 2700 W Lift Station completion extension, liquidated damages/debarment and Pay App 12, plus a $15,530 Alta Excavation sewer-manhole award. Consent payments include $466,303 treatment fees and $49,482.33 administrative services; a litigation strategy session is also listed.",
     "agendaItems": [
       {
-        "title": "The board will consider Corrio’s 2700 W Lift Station completion extension, liquidated damages/debarment and Pay App 12, plus a $15,530 Alta Excavation sewer-manhole award. Consent payments include $466,303 treatment fees and $49,482.33 administrative services; a litigation strategy session is also listed.",
-        "source": "https://www.utah.gov/pmn/sitemap/notice/1131999.html",
-        "reviewStatus": "Preliminary; individual item breakdown and substantive research outstanding"
+        "title": "Amended Change Order4: completion-date extension, no price increase; stated contract$1,863,117.13",
+        "source": "https://www.utah.gov/pmn/files/1535455.pdf",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/west-haven-ssd-december-21-2026.md"
+      },
+      {
+        "title": "Draft Resolution15-2026: proposed$79,000 delay damages and initiation of debarment proceedings; no final determination",
+        "source": "https://www.utah.gov/pmn/files/1535455.pdf",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/west-haven-ssd-december-21-2026.md"
+      },
+      {
+        "title": "Corrio Pay App12",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131999.html"
+      },
+      {
+        "title": "Alta Excavation sewer manholes award$15,530",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131999.html"
+      },
+      {
+        "title": "2027–2028 meeting schedule",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131999.html"
+      },
+      {
+        "title": "Staff/project and Central Weber updates; consent minutes/billing/payments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131999.html"
       }
     ],
-    "researchNote": "Costs, contract terms, prior votes, safeguards, alternatives, outcomes and exact story/bill applicability remain unverified.",
-    "verifiedOn": "2026-12-18"
+    "researchNote": "Packet and contractor letters partially reviewed; operative contracts, engineer determinations, safeguards, payment history and outcome remain open.",
+    "verifiedOn": "2026-12-20",
+    "briefing": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/west-haven-ssd-december-21-2026.md",
+    "publicComment": "Public presentations listed; Zoom https://us06web.zoom.us/j/82350162553 and YouTube @cityofwesthavenutah4030 per packet."
   },
   {
     "id": "1132155",
@@ -5062,5 +5085,79 @@
       }
     ],
     "verifiedOn": "2026-12-19"
+  },
+  {
+    "id": "LEG-SPEADM-20261221",
+    "title": "General Oversight Committee",
+    "body": "General Oversight Committee",
+    "area": "Statewide",
+    "date": "2026-12-21",
+    "time": "9:00 AM MT",
+    "location": "Room110 Senate Building",
+    "notice": "https://le.utah.gov/committee/committee.jsp?com=SPEADM&mtgid=20800&year=2026",
+    "packet": "https://le.utah.gov/interim/2026/pdf/00004353.pdf",
+    "status": "Scheduled",
+    "contact": "rrandles@le.utah.gov",
+    "agendaItems": [
+      {
+        "title": "Committee business/November19minutes",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004353.pdf",
+        "reviewStatus": "Agenda read; statutes/rules/audits and outcome not reviewed"
+      },
+      {
+        "title": "Emergency R156-91 Constables Licensing Act rule; agenda references2026SB218",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004353.pdf",
+        "reviewStatus": "Agenda read; statutes/rules/audits and outcome not reviewed"
+      },
+      {
+        "title": "Emergency R357-100 SHIP housing-infrastructure loan rule; agenda references2026HB492",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004353.pdf",
+        "reviewStatus": "Agenda read; statutes/rules/audits and outcome not reviewed"
+      },
+      {
+        "title": "SaltLakeCitySchoolDistrict employee discipline audit2026-34",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004353.pdf",
+        "reviewStatus": "Agenda read; statutes/rules/audits and outcome not reviewed"
+      },
+      {
+        "title": "UPPAC audit2026-39",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004353.pdf",
+        "reviewStatus": "Agenda read; statutes/rules/audits and outcome not reviewed"
+      },
+      {
+        "title": "Mail-in ballot chain of custody",
+        "source": "https://le.utah.gov/interim/2026/pdf/00004353.pdf",
+        "reviewStatus": "Agenda read; statutes/rules/audits and outcome not reviewed"
+      }
+    ],
+    "researchNote": "Agenda explicitly connectsSB218/HB492; underlying enactedtext and auditfindings unverified. Publiccomment atchair discretion; meetingpage providesparticipation guidance.",
+    "verifiedOn": "2026-12-20"
+  },
+  {
+    "id": "1130901",
+    "title": "Wayne County salary schedule and2026 budget hearing",
+    "body": "Wayne County Commission",
+    "area": "Wayne County",
+    "date": "2026-12-28",
+    "time": "3:00 PM MT",
+    "location": "18S Main,Loa,CommissionChambers",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130901.html",
+    "contact": "felicia@wayne.utah.gov",
+    "phone": "435-836-1300",
+    "status": "Scheduled",
+    "publicComment": "Inperson comments; writtencomments toClerk/Auditor beforehearing; electronicparticipation withadvance notice.",
+    "agendaItems": [
+      {
+        "title": "Electedofficial salaryschedule cost-of-living ordinance",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130901.html",
+        "reviewStatus": "Notice read; dollaramounts/budget and outcome open"
+      },
+      {
+        "title": "2026budgetamendments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130901.html",
+        "reviewStatus": "Notice read; dollaramounts/budget and outcome open"
+      }
+    ],
+    "verifiedOn": "2026-12-20"
   }
 ]
