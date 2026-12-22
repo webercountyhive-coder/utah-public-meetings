@@ -5291,5 +5291,105 @@
     ],
     "researchNote": "OPEN: tank project scope/capacity/cost/funding; CRA boundaries, taxing entities, capture share/duration, beneficiaries, but-for model, public/private obligations, safeguards, alternatives; exact published story/bill applicability; minutes/outcomes. Do not infer relationship to unrelated projects or final approval.",
     "verifiedOn": "2026-12-21"
+  },
+  {
+    "id": "1132361",
+    "title": "Harrisville2027 meeting schedule",
+    "body": "CityCouncil",
+    "area": "Weber County",
+    "date": "2027-01-12",
+    "time": "7:00 PM MT",
+    "status": "Annual schedule — verify individual notices",
+    "location": "363W IndependenceBlvd,Harrisville",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1132361.html",
+    "packet": "https://www.utah.gov/pmn/files/1536127.pdf",
+    "contact": "jfogal@harrisvillecity.gov",
+    "description": "Harrisville published its 2027 schedule: council second Tuesdays at7p.m., work sessions6p.m.; planning commission second Wednesdays at7p.m., beginning January12/13. January1 is the portal placeholder, not a scheduled meeting.",
+    "agendaItems": [
+      {
+        "title": "Council secondTuesdays7pm/worksession6pm; planning secondWednesdays7pm; firstJan12/13",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132361.html",
+        "reviewStatus": "Preliminary; underlying evidence and outcome incomplete"
+      }
+    ],
+    "researchNote": "January1portaldate isplaceholder. Annualschedule does notconfirmindividualmeeting agenda.",
+    "county": "Weber County",
+    "verifiedOn": "2026-12-22"
+  },
+  {
+    "id": "1132473",
+    "title": "Weber administrative review — JDC Ranch standards",
+    "body": "WeberCountyPlanningDivision",
+    "area": "Weber County",
+    "date": "2026-12-22",
+    "time": "2:00 PM MT",
+    "status": "Scheduled",
+    "location": "2380WashingtonBlvd,secondfloorSuite240,Ogden",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1132473.html",
+    "packet": "https://www.utah.gov/pmn/files/1536355.pdf",
+    "contact": "mborchert@webercountyutah.gov",
+    "phone": "801-399-8761",
+    "agendaItems": [
+      {
+        "title": "December16minutes",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132473.html",
+        "reviewStatus": "Preliminary; underlying evidence and outcome incomplete"
+      },
+      {
+        "title": "ZDA2026-06 JDC Ranch development-agreement lotstandards amendments",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132473.html",
+        "reviewStatus": "Preliminary; underlying evidence and outcome incomplete"
+      }
+    ],
+    "researchNote": "Notice read; packet download pending. Applicant, acreage, operative standards, prior approvals, public/private costs, safeguards and outcome unverified.",
+    "county": "Weber County",
+    "verifiedOn": "2026-12-22"
+  },
+  {
+    "id": "1130703",
+    "title": "Draper data-center temporary land-use moratorium hearing",
+    "body": "CityCouncil",
+    "area": "Salt Lake County",
+    "date": "2027-01-05",
+    "time": "7:00 PM MT",
+    "status": "Scheduled",
+    "location": "1020E PioneerRd,Draper",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130703.html",
+    "contact": "community.development@draperutah.gov",
+    "phone": "801-576-6399",
+    "publicComment": "Publichearing; writtencomments toCommunityDevelopment. RemoteCouncilmember participation doesnot establishremotepubliccomment.",
+    "agendaItems": [
+      {
+        "title": "Proposed180-daymoratorium ondata-center/powerplant/digitalinfrastructure land-useapplications,permits andrelatedapprovals",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130703.html",
+        "reviewStatus": "Preliminary; underlying evidence and outcome incomplete"
+      }
+    ],
+    "researchNote": "AmendedDec17notice read; proposednotadopted. Operativeordinance,vested-rights exceptions,costs,capacity,alternatives,safeguards,outcome andexactstory/bill applicabilityunverified. Similarpolicytopic toStGeorge; no sharedapplicant oridenticaltextestablished.",
+    "county": "Salt Lake County",
+    "verifiedOn": "2026-12-22"
+  },
+  {
+    "id": "1131013",
+    "title": "MorganCounty building/safetycode amendment hearing",
+    "body": "CountyCommission",
+    "area": "Morgan County",
+    "date": "2027-01-05",
+    "time": "6:00 PM MT",
+    "status": "Scheduled",
+    "location": "48W YoungSt,Morgan",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131013.html",
+    "contact": "kbecker@morgancountyutah.gov",
+    "publicComment": "Publicinvitedtoattend/comment; electronicparticipationnotavailable.",
+    "agendaItems": [
+      {
+        "title": "CountyCode151.05 updatesUtahbuilding/safetycodeeditions,stateamendments,appendices anddangerousbuildingcode",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131013.html",
+        "reviewStatus": "Preliminary; underlying evidence and outcome incomplete"
+      }
+    ],
+    "researchNote": "Noticeonly; proposedordinanceavailablefromBuildingDepartment801-845-4015. Fees,costs,alternatives,exactstatutorychanges andoutcomeunverified.",
+    "county": "Morgan County",
+    "verifiedOn": "2026-12-22"
   }
 ]
