@@ -4093,10 +4093,25 @@
         "reviewStatus": "Agenda evidence only; substantive research incomplete"
       }
     ],
-    "researchNote": "Packet staff report read: Sunrise renamed/revised Alba November 16; conditional recommendation requires natural hazards disclosure and fire approval before plat recording. Quantitative capacity, improvement costs, securities and acreage reconciliation outstanding. No December 16 decision verified.",
+    "researchNote": "Packet staff report read: Sunrise renamed/revised Alba November 16; conditional recommendation requires natural hazards disclosure and fire approval before plat recording. Quantitative capacity, improvement costs, securities and acreage reconciliation outstanding. No December 16 decision verified. December22packetincludesdraftDec16minutesrecordingfiveconditionalapprovals,total38lots; adoption,plat recording andconstructionunverified.",
     "verifiedOn": "2026-12-16",
     "briefing": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/december-16-17-2026-priority-review.md",
-    "packet": "https://www.utah.gov/pmn/files/1533631.pdf"
+    "packet": "https://www.utah.gov/pmn/files/1533631.pdf",
+    "outcomeEvidence": {
+      "source": "https://www.utah.gov/pmn/files/1536355.pdf",
+      "status": "Draft minutes report conditionalapproval December16; adoptionunverified",
+      "lots": [
+        9,
+        7,
+        9,
+        7,
+        6
+      ],
+      "conditions": [
+        "Recordnaturalhazardsdisclosure",
+        "FireDistrictapprovalbeforeplatrecording"
+      ]
+    }
   },
   {
     "id": "1121611",
@@ -5336,14 +5351,16 @@
         "reviewStatus": "Preliminary; underlying evidence and outcome incomplete"
       },
       {
-        "title": "ZDA2026-06 JDC Ranch development-agreement lotstandards amendments",
+        "title": "NilsonHomes JDC Ranch pocketlots:0-footlotboundary,10-footstructureseparation,10-footpublicROW/5-footprivatestreet setbacks",
         "source": "https://www.utah.gov/pmn/sitemap/notice/1132473.html",
-        "reviewStatus": "Preliminary; underlying evidence and outcome incomplete"
+        "reviewStatus": "Preliminary; underlying evidence and outcome incomplete",
+        "url": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/jdc-ranch-december-22-2026.md"
       }
     ],
-    "researchNote": "Notice read; packet download pending. Applicant, acreage, operative standards, prior approvals, public/private costs, safeguards and outcome unverified.",
+    "researchNote": "Staffreportpp1–2/14read; recommendation/authority wording needsclarification. Fullredline,capacity,costs,affordabilitysafeguards,exactstory/billapplicability andoutcomeopen.",
     "county": "Weber County",
-    "verifiedOn": "2026-12-22"
+    "verifiedOn": "2026-12-22",
+    "briefing": "https://github.com/webercountyhive-coder/utah-public-meetings/blob/main/case-briefs/jdc-ranch-december-22-2026.md"
   },
   {
     "id": "1130703",
