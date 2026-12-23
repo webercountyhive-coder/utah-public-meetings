@@ -4744,7 +4744,10 @@
       }
     ],
     "researchNote": "Costs, contract terms, prior votes, safeguards, alternatives, outcomes and exact story/bill applicability remain unverified.",
-    "verifiedOn": "2026-12-18"
+    "verifiedOn": "2026-12-23",
+    "additionalNotices": [
+      "https://www.utah.gov/pmn/sitemap/notice/1132689.html"
+    ]
   },
   {
     "id": "1131821",
@@ -5408,5 +5411,101 @@
     "researchNote": "Noticeonly; proposedordinanceavailablefromBuildingDepartment801-845-4015. Fees,costs,alternatives,exactstatutorychanges andoutcomeunverified.",
     "county": "Morgan County",
     "verifiedOn": "2026-12-22"
+  },
+  {
+    "id": "1130017",
+    "title": "Cottonwood Heights sensitive-lands standards hearing",
+    "body": "Planning Commission",
+    "area": "Salt Lake County",
+    "date": "2027-01-06",
+    "time": "5:00 PM work / 6:00 PM hearing MT",
+    "location": "2277 E Bengal Blvd, Cottonwood Heights",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1130017.html",
+    "contact": "planning@ch.utah.gov",
+    "phone": "801-944-7000",
+    "publicComment": "Three-minute oral comments during6pm businesssession. Narrative written deadlineJan5noon; genericADAtext saysWednesdaynoon—clarify; use earlierJan5deadline for advance distribution. YouTube viewing @CottonwoodHeights/streams.",
+    "agendaItems": [
+      {
+        "title": "City-initiated ZTA-26-009, Chapter19.72 Sensitive Lands Overlay development standards",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1130017.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      }
+    ],
+    "researchNote": "Staffreport promised byDecember30; not yet read. Deadline wording conflicts noted. Commission recommendation, laterCouncil decision. OPEN: operative text/maps, prior votes, public/private costs, beneficiaries, risk, alternatives, measurable safeguards; exact story/bill applicability, outcome, next steps and graphics/mobile/calendar/pin QA.",
+    "status": "Scheduled",
+    "county": "Salt Lake County",
+    "verifiedOn": "2026-12-23"
+  },
+  {
+    "id": "1132389",
+    "title": "Cedar City zoning and engineering standards hearings",
+    "body": "City Council",
+    "area": "Iron County",
+    "date": "2027-01-06",
+    "time": "5:30 PM MT",
+    "location": "10 N Main Street,Cedar City",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1132389.html",
+    "contact": "ramber@cedarcityut.gov",
+    "phone": "435-865-5106",
+    "publicComment": "Public encouraged to attend hearings; remote participation not specified.",
+    "agendaItems": [
+      {
+        "title": "Airport overlay boundaries/compatible uses",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132389.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      },
+      {
+        "title": "Home occupations",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132389.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      },
+      {
+        "title": "Intersection sight triangles",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132389.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      },
+      {
+        "title": "Repeal EngineeringStandard4.3 roadwayconstruction",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132389.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      },
+      {
+        "title": "Cross-gutter restrictions",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132389.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      },
+      {
+        "title": "Asphalt tapers",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1132389.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      }
+    ],
+    "researchNote": "Hearing notice read; amendments, maps, fiscal/safety analysis and outcome unverified. OPEN: operative text/maps, prior votes, public/private costs, beneficiaries, risk, alternatives, measurable safeguards; exact story/bill applicability, outcome, next steps and graphics/mobile/calendar/pin QA.",
+    "status": "Scheduled",
+    "county": "Iron County",
+    "verifiedOn": "2026-12-23"
+  },
+  {
+    "id": "1131483",
+    "title": "Payson–Spring Lake boundary adjustment hearing",
+    "body": "Town Council",
+    "area": "Utah County",
+    "date": "2027-01-06",
+    "time": "6:00 PM MT",
+    "location": "3744 W12240S,Spring Lake",
+    "notice": "https://www.utah.gov/pmn/sitemap/notice/1131483.html",
+    "contact": "recorder@springlakeutah.gov",
+    "publicComment": "Oral/writtencomments before hearing. Notice states writtenprotests by affectedowners meeting25%privatearea and15%value thresholds at/before hearing; underlying law not independentlyreviewed.",
+    "agendaItems": [
+      {
+        "title": "Proposed Payson–Spring Lake municipal boundary adjustment ordinance",
+        "source": "https://www.utah.gov/pmn/sitemap/notice/1131483.html",
+        "reviewStatus": "Notice read; substantive evidence incomplete"
+      }
+    ],
+    "researchNote": "Affectedparcelmap/resolution linked on townsite but not reviewed. Acreage, service/fiscalallocation, owneridentity, safeguards and outcome unverified. OPEN: operative text/maps, prior votes, public/private costs, beneficiaries, risk, alternatives, measurable safeguards; exact story/bill applicability, outcome, next steps and graphics/mobile/calendar/pin QA.",
+    "status": "Scheduled",
+    "county": "Utah County",
+    "verifiedOn": "2026-12-23"
   }
 ]
